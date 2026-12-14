@@ -1,22 +1,34 @@
-<h1 align="center">Hi, I'm Harshit Ranjan</h1>
-<p align="center"><strong>Aspiring Full Stack Developer · Open Source Contributor · AI Enthusiast</strong></p>
-<p align="center">B.Tech student in India | Building practical web and AI applications</p>
+<div align="center">
 
-## About me
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0D1117,50:172554,100:4338CA&text=Harshit%20Ranjan&fontColor=FFFFFF&fontSize=48&fontAlignY=40&desc=DEVELOPER%20%2F%20OPEN%20SOURCE%20%2F%20AI&descSize=13&descAlignY=62" alt="Harshit Ranjan — Developer / Open Source / AI"/>
 
-- Building full-stack applications with React, Node.js and Express.
-- Exploring generative AI, retrieval-augmented generation (RAG) and Python.
-- Learning through open-source contributions, code reviews and real-world projects.
-- Open to software development internships and collaborations.
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&duration=3000&pause=1000&color=818CF8&center=true&vCenter=true&width=440&lines=Building+for+the+web.;Contributing+to+open+source.;Exploring+AI+and+RAG." alt="Building for the web. Contributing to open source. Exploring AI and RAG."/>
 
-## Open source contributions
+[![GitHub](https://img.shields.io/badge/GITHUB-18181B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Harshitranjan07)
+[![Contributions](https://img.shields.io/badge/CONTRIBUTIONS-4338CA?style=for-the-badge&logo=git&logoColor=white)](https://github.com/pulls?q=is%3Apr+author%3AHarshitranjan07)
+![Availability](https://img.shields.io/badge/OPEN_TO_INTERNSHIPS-064E3B?style=for-the-badge&logoColor=white)
 
-| Pull request status | Explore |
-| --- | --- |
-| All pull requests | [View all](https://github.com/pulls?q=is%3Apr+author%3AHarshitranjan07) |
-| Merged | [View merged](https://github.com/pulls?q=is%3Apr+author%3AHarshitranjan07+is%3Amerged) |
-| Open | [View open](https://github.com/pulls?q=is%3Apr+author%3AHarshitranjan07+is%3Aopen) |
-| Closed without merging | [View closed](https://github.com/pulls?q=is%3Apr+author%3AHarshitranjan07+is%3Aclosed+is%3Aunmerged) |
+</div>
+
+### 01 / About
+
+B.Tech student and aspiring full-stack developer based in India. I build practical web applications, explore AI-powered systems and contribute to open-source software.
+
+```yaml
+focus:       Full Stack Development
+exploring:   Generative AI · RAG · Open Source
+currently:   Building projects and contributing to real codebases
+```
+
+### 02 / Open source dashboard
+
+<div align="center">
+
+[![Merged](https://img.shields.io/badge/MERGED_PRS-7C3AED?style=for-the-badge&logo=git&logoColor=white)](https://github.com/pulls?q=is%3Apr+author%3AHarshitranjan07+is%3Amerged)
+[![Open](https://img.shields.io/badge/OPEN_PRS-15803D?style=for-the-badge&logo=git&logoColor=white)](https://github.com/pulls?q=is%3Apr+author%3AHarshitranjan07+is%3Aopen)
+[![Closed](https://img.shields.io/badge/CLOSED_PRS-991B1B?style=for-the-badge&logo=git&logoColor=white)](https://github.com/pulls?q=is%3Apr+author%3AHarshitranjan07+is%3Aclosed+is%3Aunmerged)
+
+</div>
 
 <!-- PR-DASHBOARD:START -->
 | Total public PRs | Merged | Open | Closed unmerged |
@@ -39,33 +51,42 @@
 *Public GitHub search data · Updated 2026-12-14 14:33 UTC*
 <!-- PR-DASHBOARD:END -->
 
-## Technology stack
+### 03 / Developer toolkit
 
-**Frontend:** JavaScript · HTML · CSS · React · Redux  
-**Backend:** Node.js · Express · Python  
-**AI:** LangChain · ChromaDB · RAG  
-**Tools & languages:** Git · GitHub · VS Code · C · C++
+<div align="center">
 
-## Featured projects
+<img src="https://skillicons.dev/icons?i=js,react,redux,html,css,nodejs,express,python,c,cpp,git,github,vscode,vercel&perline=7&theme=dark" alt="JavaScript, React, Redux, HTML, CSS, Node.js, Express, Python, C, C++, Git, GitHub, VS Code, Vercel"/>
 
-| Project | Focus |
-| --- | --- |
-| Orael | Productivity calendar and routines |
-| BuyWise | Shopping companion and price tracking |
-| Designs Law Assistant | Retrieval-based AI assistant for Indian designs law |
-| [ReviewHub](https://github.com/hub-anand14/-product-review-management-system) | Product review management system · [Live demo](https://product-review-management-system.vercel.app/) |
+<br/>
 
-## GitHub activity
+![LangChain](https://img.shields.io/badge/LangChain-172554?style=flat-square&logo=langchain&logoColor=white)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-312E81?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG-312E81?style=flat-square)
 
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=Harshitranjan07&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub statistics" width="48%" />
-<img src="https://streak-stats.demolab.com?user=Harshitranjan07&theme=github-dark-blue&hide_border=true" alt="Contribution streak" width="48%" />
-</p>
+</div>
 
-<p align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=Harshitranjan07&theme=github-compact&hide_border=true" alt="GitHub activity graph" width="100%" /></p>
+### 04 / Selected work
 
-## Connect
+<table>
+<tr><td width="50%"><h3>◈ Orael</h3><p>Productivity calendar, routines and task management.</p><code>Productivity</code></td><td width="50%"><h3>◈ BuyWise</h3><p>Shopping companion for price comparison and tracking.</p><code>Web application</code></td></tr>
+<tr><td width="50%"><h3>◈ Designs Law Assistant</h3><p>Retrieval-based AI assistant for Indian designs law.</p><code>Python · RAG</code></td><td width="50%"><h3>◈ ReviewHub</h3><p>Product review management system.</p><a href="https://product-review-management-system.vercel.app/">Live demo</a> · <a href="https://github.com/hub-anand14/-product-review-management-system">Source</a></td></tr>
+</table>
 
-[GitHub](https://github.com/Harshitranjan07) · [Open source pull requests](https://github.com/pulls?q=is%3Apr+author%3AHarshitranjan07)
+### 05 / GitHub analytics
 
-<p align="center"><em>Build useful things. Keep learning. Contribute consistently.</em></p>
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Harshitranjan07&show_icons=true&hide_border=true&bg_color=0D1117&title_color=818CF8&icon_color=818CF8&text_color=C9D1D9" alt="GitHub statistics"/>
+<img width="49%" src="https://streak-stats.demolab.com?user=Harshitranjan07&hide_border=true&background=0D1117&ring=818CF8&fire=A78BFA&currStreakLabel=818CF8&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8" alt="Contribution streak"/>
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Harshitranjan07&bg_color=0D1117&color=818CF8&line=818CF8&point=FFFFFF&area=true&hide_border=true" alt="Contribution activity graph"/>
+
+</div>
+
+<div align="center">
+
+<sub>BUILD · LEARN · CONTRIBUTE</sub>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=90&section=footer&color=0:0D1117,50:172554,100:4338CA" alt=""/>
+
+</div>
