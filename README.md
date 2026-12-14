@@ -1,84 +1,108 @@
-<div align="center">
+<a href="https://harshitranjan.in/"><img width="100%" src="./assets/hero.svg" alt="Harshit Ranjan — Full-stack development, open source and applied AI. Open to internships and collaboration."></a>
 
-<img width="100%" src="./assets/hero.svg" alt="Harshit Ranjan — Full Stack, Open Source and Applied AI"/>
+<p align="center">
+  <strong><a href="https://harshitranjan.in/">Portfolio</a></strong> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/harshit-ranjan-8ba8a2381/">LinkedIn</a> &nbsp; · &nbsp;
+  <a href="https://leetcode.com/u/harshit_ranjan_07/">LeetCode</a> &nbsp; · &nbsp;
+  <a href="https://github.com/Harshitranjan07?tab=repositories">Repositories</a>
+</p>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&duration=3000&pause=1000&color=818CF8&center=true&vCenter=true&width=440&lines=Building+for+the+web.;Contributing+to+open+source.;Exploring+AI+and+RAG." alt="Building for the web. Contributing to open source. Exploring AI and RAG."/>
+I'm **Harshit**, a B.Tech computer science student in India studying AI and machine learning. I build web apps with React and Node.js, and I use Python to build search tools that show where each answer came from.
 
-[![GitHub](https://img.shields.io/badge/GITHUB-18181B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Harshitranjan07)
-[![Contributions](https://img.shields.io/badge/CONTRIBUTIONS-4338CA?style=for-the-badge&logo=git&logoColor=white)](https://github.com/pulls?q=is%3Apr+author%3AHarshitranjan07)
-![Availability](https://img.shields.io/badge/OPEN_TO_INTERNSHIPS-064E3B?style=for-the-badge&logoColor=white)
+## Open source
 
-</div>
-
-### 01 / Developer overview
-
-B.Tech student and aspiring full-stack developer based in India. I build practical web applications, explore AI-powered systems and contribute to open-source software.
-
-**Current focus:** Full-stack development, generative AI and meaningful open-source contributions.
-
-### 02 / Open source dashboard
-
-Contributing to real codebases through bug fixes, tests, documentation and accessibility improvements.
-
-[All PRs](https://github.com/pulls?q=is%3Apr+author%3AHarshitranjan07) · [Merged](https://github.com/pulls?q=is%3Apr+author%3AHarshitranjan07+is%3Amerged) · [Open](https://github.com/pulls?q=is%3Apr+author%3AHarshitranjan07+is%3Aopen) · [Closed unmerged](https://github.com/pulls?q=is%3Apr+author%3AHarshitranjan07+is%3Aclosed+is%3Aunmerged)
+Two of my favorite merged contributions fixed small details that users notice. In [Carbon for IBM Products](https://github.com/carbon-design-system/ibm-products/pull/10055), I added the missing props for disabling card buttons. In [Claude Tab Label](https://github.com/seuthootDev/claude-tab-label/pull/14), I fixed how short tab titles handle emoji and accented characters.
 
 <!-- PR-DASHBOARD:START -->
-| Total public PRs | Merged | Open | Closed unmerged |
-| ---: | ---: | ---: | ---: |
-| 44 | 21 | 7 | 16 |
+![44 public PRs, 21 merged, 7 open, 16 closed unmerged](./assets/pull-requests.svg)
 
-### Recent pull requests
+[All public PRs](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Apublic%20author%3AHarshitranjan07) · [Merged](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Apublic%20author%3AHarshitranjan07%20is%3Amerged) · [Open](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Apublic%20author%3AHarshitranjan07%20is%3Aopen) · [Closed unmerged](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Apublic%20author%3AHarshitranjan07%20is%3Aclosed%20is%3Aunmerged)
 
-| Repository | Pull request | Status |
-| --- | --- | --- |
-| [carbon-design-system/carbon-components-angular](https://github.com/carbon-design-system/carbon-components-angular) | [fix(header): avoid invalid accessible labels](https://github.com/carbon-design-system/carbon-components-angular/pull/3664) | Open |
-| [szamski/ripperdoc-tui](https://github.com/szamski/ripperdoc-tui) | [fix(cli): report the rip client version](https://github.com/szamski/ripperdoc-tui/pull/5) | Merged |
-| [mateopinto56-go/opencode-session-tools](https://github.com/mateopinto56-go/opencode-session-tools) | [Validate SESSION_CAP after parsing CLI arguments](https://github.com/mateopinto56-go/opencode-session-tools/pull/10) | Open |
-| [mateopinto56-go/read-check](https://github.com/mateopinto56-go/read-check) | [Return success for explicit help flags](https://github.com/mateopinto56-go/read-check/pull/10) | Merged |
-| [floor/material](https://github.com/floor/material) | [Test the large FAB container corner](https://github.com/floor/material/pull/1200) | Closed |
-| [sugarlabs/musicblocks](https://github.com/sugarlabs/musicblocks) | [docs: fix broken links, paths, and file references](https://github.com/sugarlabs/musicblocks/pull/10621) | Merged |
-| [google/googletest](https://github.com/google/googletest) | [Keep ordinary forward slashes readable in JSON reports](https://github.com/google/googletest/pull/5209) | Open |
-| [microsoft/lsprotocol](https://github.com/microsoft/lsprotocol) | [Expose Rust LSP method names through Display](https://github.com/microsoft/lsprotocol/pull/472) | Open |
+**10 merged PRs** across **8 repositories** owned by other people or organizations.
 
-*Public GitHub search data · Updated 2026-12-14 14:33 UTC*
+### Open pull requests (7)
+
+| Repository | Pull request | Updated (UTC) |
+| :--- | :--- | :--- |
+| <sub>carbon-design-system</sub><br>[carbon-components-angular](https://github.com/carbon-design-system/carbon-components-angular) | [#3664 · fix&#40;header&#41;&#58; avoid invalid accessible labels](https://github.com/carbon-design-system/carbon-components-angular/pull/3664) | 2026-12-14 |
+| <sub>mateopinto56-go</sub><br>[opencode-session-tools](https://github.com/mateopinto56-go/opencode-session-tools) | [#10 · Validate SESSION&#95;CAP after parsing CLI arguments](https://github.com/mateopinto56-go/opencode-session-tools/pull/10) | 2026-12-14 |
+| <sub>google</sub><br>[googletest](https://github.com/google/googletest) | [#5209 · Keep ordinary forward slashes readable in JSON reports](https://github.com/google/googletest/pull/5209) | 2026-12-11 |
+| <sub>microsoft</sub><br>[lsprotocol](https://github.com/microsoft/lsprotocol) | [#472 · Expose Rust LSP method names through Display](https://github.com/microsoft/lsprotocol/pull/472) | 2026-12-11 |
+| <sub>microsoft</sub><br>[vscode](https://github.com/microsoft/vscode) | [#353004 · Use the Monaco overflow container for Find widget tooltips](https://github.com/microsoft/vscode/pull/353004) | 2026-12-10 |
+| <sub>meshery</sub><br>[meshery](https://github.com/meshery/meshery) | [#24400 · &#91;Models&#93; Add VaultAuth reference relationships to Vault Secrets model](https://github.com/meshery/meshery/pull/24400) | 2026-12-09 |
+| <sub>sugarlabs</sub><br>[musicblocks](https://github.com/sugarlabs/musicblocks) | [#10619 · docs&#58; fix spelling typos across user guide and developer docs](https://github.com/sugarlabs/musicblocks/pull/10619) | 2026-12-01 |
+
+<details>
+<summary><strong>Merged (21)</strong></summary>
+
+| Repository | Pull request | Updated (UTC) |
+| :--- | :--- | :--- |
+| <sub>szamski</sub><br>[ripperdoc-tui](https://github.com/szamski/ripperdoc-tui) | [#5 · fix&#40;cli&#41;&#58; report the rip client version](https://github.com/szamski/ripperdoc-tui/pull/5) | 2026-12-14 |
+| <sub>mateopinto56-go</sub><br>[read-check](https://github.com/mateopinto56-go/read-check) | [#10 · Return success for explicit help flags](https://github.com/mateopinto56-go/read-check/pull/10) | 2026-12-13 |
+| <sub>sugarlabs</sub><br>[musicblocks](https://github.com/sugarlabs/musicblocks) | [#10621 · docs&#58; fix broken links&#44; paths&#44; and file references](https://github.com/sugarlabs/musicblocks/pull/10621) | 2026-12-12 |
+| <sub>FarukValjevac</sub><br>[stackexpiry](https://github.com/FarukValjevac/stackexpiry) | [#248 · docs&#58; add GitLab and Azure Pipelines examples](https://github.com/FarukValjevac/stackexpiry/pull/248) | 2026-12-10 |
+| <sub>FarukValjevac</sub><br>[stackexpiry](https://github.com/FarukValjevac/stackexpiry) | [#247 · feat&#58; detect PHP&#44; Rust and &#46;NET in tool version files](https://github.com/FarukValjevac/stackexpiry/pull/247) | 2026-12-10 |
+| <sub>FarukValjevac</sub><br>[stackexpiry](https://github.com/FarukValjevac/stackexpiry) | [#244 · feat&#58; read the Ruby version from a Gemfile](https://github.com/FarukValjevac/stackexpiry/pull/244) | 2026-12-10 |
+| <sub>seuthootDev</sub><br>[claude-tab-label](https://github.com/seuthootDev/claude-tab-label) | [#14 · Keep grapheme clusters intact when shortening tab labels](https://github.com/seuthootDev/claude-tab-label/pull/14) | 2026-12-10 |
+| <sub>floor</sub><br>[material](https://github.com/floor/material) | [#1284 · Measure the bottom app bar container corner](https://github.com/floor/material/pull/1284) | 2026-12-09 |
+| <sub>carbon-design-system</sub><br>[ibm-products](https://github.com/carbon-design-system/ibm-products) | [#10055 · fix&#58; missing props in ExpressiveCard &#40;&#35;10045&#41;](https://github.com/carbon-design-system/ibm-products/pull/10055) | 2026-12-08 |
+| <sub>Harshitranjan07</sub><br>[musicblocks](https://github.com/Harshitranjan07/musicblocks) | [#1 · fix&#40;abcLoader&#41;&#58; attach error listener and clean up failed script tags](https://github.com/Harshitranjan07/musicblocks/pull/1) | 2026-11-25 |
+| <sub>Harshitranjan07</sub><br>[musicblocks](https://github.com/Harshitranjan07/musicblocks) | [#11 · fix&#40;block&#41;&#58; replace &#34;&#63;&#63;&#63;&#34; fallback label with &#95;&#40;&#34;&#63;&#34;&#41; for null&#45;value blocks &#40;&#35;6843&#41;](https://github.com/Harshitranjan07/musicblocks/pull/11) | 2026-11-25 |
+| <sub>Harshitranjan07</sub><br>[musicblocks](https://github.com/Harshitranjan07/musicblocks) | [#10 · fix&#40;rubrics&#41;&#58; align block name switches with active blocks &#40;&#35;8456&#41;](https://github.com/Harshitranjan07/musicblocks/pull/10) | 2026-11-25 |
+| <sub>Harshitranjan07</sub><br>[musicblocks](https://github.com/Harshitranjan07/musicblocks) | [#9 · fix&#40;theme&#41;&#58; close theme dropdown immediately and fix high contrast styling](https://github.com/Harshitranjan07/musicblocks/pull/9) | 2026-11-25 |
+| <sub>Harshitranjan07</sub><br>[musicblocks](https://github.com/Harshitranjan07/musicblocks) | [#8 · fix&#40;pitch&#41;&#58; undo active transposition before scalar step](https://github.com/Harshitranjan07/musicblocks/pull/8) | 2026-11-25 |
+| <sub>Harshitranjan07</sub><br>[musicblocks](https://github.com/Harshitranjan07/musicblocks) | [#7 · fix&#40;notation&#41;&#58; combine tied drums onto first beat for export](https://github.com/Harshitranjan07/musicblocks/pull/7) | 2026-11-25 |
+| <sub>Harshitranjan07</sub><br>[musicblocks](https://github.com/Harshitranjan07/musicblocks) | [#6 · fix&#40;logo&#41;&#58; track iteration budget per turtle](https://github.com/Harshitranjan07/musicblocks/pull/6) | 2026-11-25 |
+| <sub>Harshitranjan07</sub><br>[musicblocks](https://github.com/Harshitranjan07/musicblocks) | [#5 · fix&#40;logo&#41;&#58; flush scheduled child blocks in doBreak](https://github.com/Harshitranjan07/musicblocks/pull/5) | 2026-11-25 |
+| <sub>Harshitranjan07</sub><br>[musicblocks](https://github.com/Harshitranjan07/musicblocks) | [#4 · fix&#40;modewidget&#41;&#58; notify synth temperamentChanged on tuning changes](https://github.com/Harshitranjan07/musicblocks/pull/4) | 2026-11-25 |
+| <sub>Harshitranjan07</sub><br>[musicblocks](https://github.com/Harshitranjan07/musicblocks) | [#3 · fix&#40;blocks&#41;&#58; restore boundary&#46;show&#40;&#41; for off&#45;screen blocks](https://github.com/Harshitranjan07/musicblocks/pull/3) | 2026-11-25 |
+| <sub>Harshitranjan07</sub><br>[musicblocks](https://github.com/Harshitranjan07/musicblocks) | [#2 · fix&#40;planet&#41;&#58; guard null this&#46;planet in onConverterLoad](https://github.com/Harshitranjan07/musicblocks/pull/2) | 2026-11-25 |
+| <sub>hub-anand14</sub><br>[-product-review-management-system](https://github.com/hub-anand14/-product-review-management-system) | [#1 · feat&#40;frontend&#41;&#58; implement Product Review Management System UI](https://github.com/hub-anand14/-product-review-management-system/pull/1) | 2026-10-10 |
+
+</details>
+
+<details>
+<summary><strong>Closed without merging (16)</strong></summary>
+
+| Repository | Pull request | Updated (UTC) |
+| :--- | :--- | :--- |
+| <sub>floor</sub><br>[material](https://github.com/floor/material) | [#1200 · Test the large FAB container corner](https://github.com/floor/material/pull/1200) | 2026-12-12 |
+| <sub>nicitaacom</sub><br>[23_store](https://github.com/nicitaacom/23_store) | [#123 · fix&#58; keep storefront visible until the new year backdrop mounts](https://github.com/nicitaacom/23_store/pull/123) | 2026-12-11 |
+| <sub>sugarlabs</sub><br>[musicblocks](https://github.com/sugarlabs/musicblocks) | [#10617 · docs&#58; clarify Jest coverage defaults and focused testing workflow](https://github.com/sugarlabs/musicblocks/pull/10617) | 2026-12-08 |
+| <sub>sugarlabs</sub><br>[musicblocks](https://github.com/sugarlabs/musicblocks) | [#10618 · docs&#58; clarify Clear Screen behavior in Canvas Toolbar](https://github.com/sugarlabs/musicblocks/pull/10618) | 2026-12-04 |
+| <sub>kittenluv1</sub><br>[clubhouse](https://github.com/kittenluv1/clubhouse) | [#490 · Fix duplicate club ID lookup in ReviewForm &#40;&#35;470&#41;](https://github.com/kittenluv1/clubhouse/pull/490) | 2026-11-29 |
+| <sub>sugarlabs</sub><br>[musicblocks](https://github.com/sugarlabs/musicblocks) | [#10620 · docs&#58; remove removed note&#45;creation keyboard shortcuts from guide](https://github.com/sugarlabs/musicblocks/pull/10620) | 2026-11-26 |
+| <sub>vikas0799</sub><br>[staynest](https://github.com/vikas0799/staynest) | [#285 · &#40;Roll No&#58; 37&#41; feat&#40;listings&#41;&#58; add stay location map](https://github.com/vikas0799/staynest/pull/285) | 2026-10-05 |
+| <sub>vikas0799</sub><br>[staynest](https://github.com/vikas0799/staynest) | [#284 · &#40;Roll No&#58; 37&#41; feat&#40;listings&#41;&#58; add image gallery](https://github.com/vikas0799/staynest/pull/284) | 2026-10-05 |
+| <sub>vikas0799</sub><br>[staynest](https://github.com/vikas0799/staynest) | [#281 · &#40;Roll No&#58; 37&#41; feat&#40;ui&#41;&#58; add listing skeleton cards](https://github.com/vikas0799/staynest/pull/281) | 2026-10-05 |
+| <sub>vikas0799</sub><br>[staynest](https://github.com/vikas0799/staynest) | [#280 · &#40;Roll No&#58; 37&#41; fix&#40;ui&#41;&#58; improve mobile responsiveness](https://github.com/vikas0799/staynest/pull/280) | 2026-10-05 |
+| <sub>vikas0799</sub><br>[staynest](https://github.com/vikas0799/staynest) | [#275 · &#40;Roll No&#58; 37&#41; fix&#40;search&#41;&#58; escape regex input](https://github.com/vikas0799/staynest/pull/275) | 2026-10-05 |
+| <sub>vikas0799</sub><br>[staynest](https://github.com/vikas0799/staynest) | [#215 · &#91;Roll 37&#93;fix&#40;t37&#41;&#58; confirm booking cancellation](https://github.com/vikas0799/staynest/pull/215) | 2026-10-05 |
+| <sub>vikas0799</sub><br>[staynest](https://github.com/vikas0799/staynest) | [#229 · &#91;Roll 37&#93; fix&#40;37&#41;&#58; add listing form validation](https://github.com/vikas0799/staynest/pull/229) | 2026-10-05 |
+| <sub>vikas0799</sub><br>[staynest](https://github.com/vikas0799/staynest) | [#213 · &#91;Roll 37 &#93;fix&#40;37&#41;&#58; validate listing form fields](https://github.com/vikas0799/staynest/pull/213) | 2026-10-05 |
+| <sub>vikas0799</sub><br>[staynest](https://github.com/vikas0799/staynest) | [#249 · &#91;Roll 37&#93; fix&#40;booking&#41;&#58; prevent past check&#45;in dates](https://github.com/vikas0799/staynest/pull/249) | 2026-10-05 |
+| <sub>vikas0799</sub><br>[staynest](https://github.com/vikas0799/staynest) | [#211 · &#91;Roll 37&#93;&#58; add screenshots and demo gif](https://github.com/vikas0799/staynest/pull/211) | 2026-10-05 |
+
+</details>
 <!-- PR-DASHBOARD:END -->
 
-### 03 / Developer toolkit
+<sub>Public PRs I authored, including PRs in my own forks. Dates show the last activity on each PR. <a href="https://github.com/Harshitranjan07/Harshitranjan07/actions/workflows/pr-dashboard.yml">Checked every six hours</a>.</sub>
 
-<div align="center">
+## Selected projects
 
-<img src="https://skillicons.dev/icons?i=js,react,redux,html,css,nodejs,express,python,c,cpp,git,github,vscode,vercel&perline=7&theme=dark" alt="JavaScript, React, Redux, HTML, CSS, Node.js, Express, Python, C, C++, Git, GitHub, VS Code, Vercel"/>
+| Project | What I built | Tools |
+| :--- | :--- | :--- |
+| [ORAEL](https://github.com/Harshitranjan07/ORAEL-Time-Growth-Companion) · [Demo](https://harshitranjan07.github.io/ORAEL-Time-Growth-Companion/) | A calendar for planning recurring routines and tracking time spent on goals. | React, TypeScript, Tailwind CSS |
+| [BuyWise](https://github.com/Harshitranjan07/BuyWise-Your-Smart-Shopping-Companion.) | A shopping app that compares prices across Indian stores and sends price-drop alerts. | TypeScript, Node.js, Express |
+| [Designs Law Assistant](https://github.com/Harshitranjan07/designs-law-assistant) | A search assistant that answers questions about India's designs manual and cites the relevant pages. | Python, LangChain, ChromaDB |
+| [BRIO](https://github.com/Harshitranjan07/BRIO-Confidence-in-every-conversation) · [Demo](https://harshitranjan07.github.io/BRIO-Confidence-in-every-conversation/) | An Android app that checks for signs of scams during calls using on-device processing. | Kotlin, Jetpack Compose |
+| [ReviewHub](https://github.com/hub-anand14/-product-review-management-system) · [Demo](https://product-review-management-system.vercel.app/) | I built the [review interface](https://github.com/hub-anand14/-product-review-management-system/pull/1) for our team's product review platform. | React, JavaScript |
 
-<br/>
+## Developer toolkit
 
-![LangChain](https://img.shields.io/badge/LangChain-172554?style=flat-square&logo=langchain&logoColor=white)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-312E81?style=flat-square)
-![RAG](https://img.shields.io/badge/RAG-312E81?style=flat-square)
+**Web** &nbsp; JavaScript · TypeScript · React · Redux · Node.js · Express · MongoDB  
+**AI and search** &nbsp; Python · Retrieval-augmented generation (RAG) · LangChain · ChromaDB  
+**Mobile and systems** &nbsp; Kotlin · Jetpack Compose · C · C++  
+**Workflow** &nbsp; Git · GitHub Actions · VS Code · Vercel
 
-</div>
-
-### 04 / Selected work
-
-<table>
-<tr><td width="50%"><h3>◈ Orael</h3><p>Productivity calendar, routines and task management.</p><code>Productivity</code></td><td width="50%"><h3>◈ BuyWise</h3><p>Shopping companion for price comparison and tracking.</p><code>Web application</code></td></tr>
-<tr><td width="50%"><h3>◈ Designs Law Assistant</h3><p>Retrieval-based AI assistant for Indian designs law.</p><code>Python · RAG</code></td><td width="50%"><h3>◈ ReviewHub</h3><p>Product review management system.</p><a href="https://product-review-management-system.vercel.app/">Live demo</a> · <a href="https://github.com/hub-anand14/-product-review-management-system">Source</a></td></tr>
-</table>
-
-### 05 / GitHub analytics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Harshitranjan07&show_icons=true&hide_border=true&bg_color=0D1117&title_color=818CF8&icon_color=818CF8&text_color=C9D1D9" alt="GitHub statistics"/>
-<img width="49%" src="https://streak-stats.demolab.com?user=Harshitranjan07&hide_border=true&background=0D1117&ring=818CF8&fire=A78BFA&currStreakLabel=818CF8&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8" alt="Contribution streak"/>
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Harshitranjan07&bg_color=0D1117&color=818CF8&line=818CF8&point=FFFFFF&area=true&hide_border=true" alt="Contribution activity graph"/>
-
-</div>
-
-<div align="center">
-
-<sub>BUILD · LEARN · CONTRIBUTE</sub>
-
-
-
-</div>
+I'm open to **software development internships** and open-source collaboration. [Connect with me on LinkedIn](https://www.linkedin.com/in/harshit-ranjan-8ba8a2381/).

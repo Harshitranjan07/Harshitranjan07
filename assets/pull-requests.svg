@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 162" width="1000" height="162" role="img">
+<title>44 public PRs, 21 merged, 7 open, 16 closed unmerged</title>
+<rect width="1000" height="162" rx="18" fill="#10192f"/>
+<g font-family="system-ui, sans-serif" text-anchor="middle">
+<text x="120" y="66" font-size="46" font-weight="700" fill="#f1f5f9">44</text>
+<text x="120" y="100" font-size="21" fill="#dbe4f6">All public PRs</text>
+<text x="350" y="66" font-size="46" font-weight="700" fill="#b69afa">21</text>
+<text x="350" y="100" font-size="21" fill="#dbe4f6">Merged</text>
+<rect x="34.00" y="128" width="444.82" height="9" fill="#b69afa"/>
+<text x="576" y="66" font-size="46" font-weight="700" fill="#50dfb1">7</text>
+<text x="576" y="100" font-size="21" fill="#dbe4f6">Open</text>
+<rect x="478.82" y="128" width="148.27" height="9" fill="#50dfb1"/>
+<text x="838" y="66" font-size="46" font-weight="700" fill="#fb9e94">16</text>
+<text x="838" y="100" font-size="21" fill="#dbe4f6">Closed unmerged</text>
+<rect x="627.09" y="128" width="338.91" height="9" fill="#fb9e94"/>
+</g>
+</svg>
