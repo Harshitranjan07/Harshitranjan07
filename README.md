@@ -19,7 +19,24 @@
 | Closed without merging | [View closed](https://github.com/pulls?q=is%3Apr+author%3AHarshitranjan07+is%3Aclosed+is%3Aunmerged) |
 
 <!-- PR-DASHBOARD:START -->
-*Live contribution summary will appear here after the first successful workflow run.*
+| Total public PRs | Merged | Open | Closed unmerged |
+| ---: | ---: | ---: | ---: |
+| 44 | 21 | 7 | 16 |
+
+### Recent pull requests
+
+| Repository | Pull request | Status |
+| --- | --- | --- |
+| [carbon-design-system/carbon-components-angular](https://github.com/carbon-design-system/carbon-components-angular) | [fix(header): avoid invalid accessible labels](https://github.com/carbon-design-system/carbon-components-angular/pull/3664) | Open |
+| [szamski/ripperdoc-tui](https://github.com/szamski/ripperdoc-tui) | [fix(cli): report the rip client version](https://github.com/szamski/ripperdoc-tui/pull/5) | Merged |
+| [mateopinto56-go/opencode-session-tools](https://github.com/mateopinto56-go/opencode-session-tools) | [Validate SESSION_CAP after parsing CLI arguments](https://github.com/mateopinto56-go/opencode-session-tools/pull/10) | Open |
+| [mateopinto56-go/read-check](https://github.com/mateopinto56-go/read-check) | [Return success for explicit help flags](https://github.com/mateopinto56-go/read-check/pull/10) | Merged |
+| [floor/material](https://github.com/floor/material) | [Test the large FAB container corner](https://github.com/floor/material/pull/1200) | Closed |
+| [sugarlabs/musicblocks](https://github.com/sugarlabs/musicblocks) | [docs: fix broken links, paths, and file references](https://github.com/sugarlabs/musicblocks/pull/10621) | Merged |
+| [google/googletest](https://github.com/google/googletest) | [Keep ordinary forward slashes readable in JSON reports](https://github.com/google/googletest/pull/5209) | Open |
+| [microsoft/lsprotocol](https://github.com/microsoft/lsprotocol) | [Expose Rust LSP method names through Display](https://github.com/microsoft/lsprotocol/pull/472) | Open |
+
+*Public GitHub search data · Updated 2026-12-14 14:33 UTC*
 <!-- PR-DASHBOARD:END -->
 
 ## Technology stack
