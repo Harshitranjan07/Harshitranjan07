@@ -1,0 +1,63 @@
+name: Update public PR dashboard
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 */6 * * *'
+  push:
+    paths:
+      - '.github/workflows/pr-dashboard.yml'
+permissions:
+  contents: write
+concurrency:
+  group: profile-dashboard
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch public PR statistics
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import os, json, urllib.request, urllib.parse
+          from pathlib import Path
+          from datetime import datetime, timezone
+          user = "Harshitranjan07"
+          def search(extra="", limit=1):
+              q = f"is:pr is:public author:{user} {extra}"
+              url = "https://api.github.com/search/issues?" + urllib.parse.urlencode({"q": q, "per_page": limit, "sort": "updated", "order": "desc"})
+              req = urllib.request.Request(url, headers={"Authorization": "Bearer " + os.environ["GH_TOKEN"], "Accept": "application/vnd.github+json"})
+              with urllib.request.urlopen(req) as response:
+                  data = json.load(response)
+              if data.get("incomplete_results"):
+                  raise RuntimeError("Incomplete search results")
+              return data
+          recent = search(limit=8)
+          counts = [recent["total_count"], search("is:merged")["total_count"], search("is:open")["total_count"], search("is:closed is:unmerged")["total_count"]]
+          lines = ["| Total public PRs | Merged | Open | Closed unmerged |", "| ---: | ---: | ---: | ---: |", "| " + " | ".join(map(str, counts)) + " |", "", "### Recent pull requests", "", "| Repository | Pull request | Status |", "| --- | --- | --- |"]
+          for item in recent["items"]:
+              repo = item["repository_url"].split("/repos/")[-1]
+              title = item["title"].replace("|", "&#124;").replace("[", "&#91;").replace("]", "&#93;").replace("<", "&lt;").replace(">", "&gt;").replace("\n", " ")
+              status = "Merged" if item["pull_request"].get("merged_at") else ("Draft" if item.get("draft") and item["state"] == "open" else item["state"].capitalize())
+              lines.append(f"| [{repo}](https://github.com/{repo}) | [{title}]({item['html_url']}) | {status} |")
+          if not recent["items"]:
+              lines.append("| — | No public PRs found | — |")
+          lines += ["", "*Public GitHub search data · Updated " + datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC") + "*"]
+          p = Path("README.md")
+          s = p.read_text()
+          start = "<!-- PR-DASHBOARD:START -->"
+          end = "<!-- PR-DASHBOARD:END -->"
+          a, b = s.index(start)+len(start), s.index(end)
+          p.write_text(s[:a]+"\n"+"\n".join(lines)+"\n"+s[b:])
+          PY
+      - name: Publish dashboard
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh public pull request dashboard"
+            git push
+          fi
