@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0D1117,50:172554,100:4338CA&text=Harshit%20Ranjan&fontColor=FFFFFF&fontSize=48&fontAlignY=40&desc=DEVELOPER%20%2F%20OPEN%20SOURCE%20%2F%20AI&descSize=13&descAlignY=62" alt="Harshit Ranjan — Developer / Open Source / AI"/>
+<img width="100%" src="./assets/hero.svg" alt="Harshit Ranjan — Full Stack, Open Source and Applied AI"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&duration=3000&pause=1000&color=818CF8&center=true&vCenter=true&width=440&lines=Building+for+the+web.;Contributing+to+open+source.;Exploring+AI+and+RAG." alt="Building for the web. Contributing to open source. Exploring AI and RAG."/>
 
@@ -10,25 +10,17 @@
 
 </div>
 
-### 01 / About
+### 01 / Developer overview
 
 B.Tech student and aspiring full-stack developer based in India. I build practical web applications, explore AI-powered systems and contribute to open-source software.
 
-```yaml
-focus:       Full Stack Development
-exploring:   Generative AI · RAG · Open Source
-currently:   Building projects and contributing to real codebases
-```
+**Current focus:** Full-stack development, generative AI and meaningful open-source contributions.
 
 ### 02 / Open source dashboard
 
-<div align="center">
+Contributing to real codebases through bug fixes, tests, documentation and accessibility improvements.
 
-[![Merged](https://img.shields.io/badge/MERGED_PRS-7C3AED?style=for-the-badge&logo=git&logoColor=white)](https://github.com/pulls?q=is%3Apr+author%3AHarshitranjan07+is%3Amerged)
-[![Open](https://img.shields.io/badge/OPEN_PRS-15803D?style=for-the-badge&logo=git&logoColor=white)](https://github.com/pulls?q=is%3Apr+author%3AHarshitranjan07+is%3Aopen)
-[![Closed](https://img.shields.io/badge/CLOSED_PRS-991B1B?style=for-the-badge&logo=git&logoColor=white)](https://github.com/pulls?q=is%3Apr+author%3AHarshitranjan07+is%3Aclosed+is%3Aunmerged)
-
-</div>
+[All PRs](https://github.com/pulls?q=is%3Apr+author%3AHarshitranjan07) · [Merged](https://github.com/pulls?q=is%3Apr+author%3AHarshitranjan07+is%3Amerged) · [Open](https://github.com/pulls?q=is%3Apr+author%3AHarshitranjan07+is%3Aopen) · [Closed unmerged](https://github.com/pulls?q=is%3Apr+author%3AHarshitranjan07+is%3Aclosed+is%3Aunmerged)
 
 <!-- PR-DASHBOARD:START -->
 | Total public PRs | Merged | Open | Closed unmerged |
@@ -87,6 +79,6 @@ currently:   Building projects and contributing to real codebases
 
 <sub>BUILD · LEARN · CONTRIBUTE</sub>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=90&section=footer&color=0:0D1117,50:172554,100:4338CA" alt=""/>
+
 
 </div>
