@@ -14,29 +14,32 @@ I'm **Harshit**, a B.Tech computer science student in India studying AI and mach
 Two of my favorite merged contributions fixed small details that users notice. In [Carbon for IBM Products](https://github.com/carbon-design-system/ibm-products/pull/10055), I added the missing props for disabling card buttons. In [Claude Tab Label](https://github.com/seuthootDev/claude-tab-label/pull/14), I fixed how short tab titles handle emoji and accented characters.
 
 <!-- PR-DASHBOARD:START -->
-![44 public PRs, 21 merged, 7 open, 16 closed unmerged](./assets/pull-requests.svg)
+![48 public PRs, 22 merged, 9 open, 17 closed unmerged](./assets/pull-requests.svg)
 
 [All public PRs](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Apublic%20author%3AHarshitranjan07) · [Merged](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Apublic%20author%3AHarshitranjan07%20is%3Amerged) · [Open](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Apublic%20author%3AHarshitranjan07%20is%3Aopen) · [Closed unmerged](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Apublic%20author%3AHarshitranjan07%20is%3Aclosed%20is%3Aunmerged)
 
-**10 merged PRs** across **8 repositories** owned by other people or organizations.
+**11 merged PRs** across **9 repositories** owned by other people or organizations.
 
-### Open pull requests (7)
+### Open pull requests (9)
 
 | Repository | Pull request | Updated (UTC) |
 | :--- | :--- | :--- |
+| <sub>elastic</sub><br>[ecs](https://github.com/elastic/ecs) | [#2734 · Clarify the data stream namespace byte limit](https://github.com/elastic/ecs/pull/2734) | 2026-12-17 |
+| <sub>carbon-design-system</sub><br>[carbon-components-angular](https://github.com/carbon-design-system/carbon-components-angular) | [#3667 · fix&#40;datepicker&#41;&#58; sync native mobile disabled state](https://github.com/carbon-design-system/carbon-components-angular/pull/3667) | 2026-12-17 |
+| <sub>microsoft</sub><br>[lsprotocol](https://github.com/microsoft/lsprotocol) | [#473 · Export Rust LSPObject and LSPArray aliases](https://github.com/microsoft/lsprotocol/pull/473) | 2026-12-17 |
 | <sub>carbon-design-system</sub><br>[carbon-components-angular](https://github.com/carbon-design-system/carbon-components-angular) | [#3664 · fix&#40;header&#41;&#58; avoid invalid accessible labels](https://github.com/carbon-design-system/carbon-components-angular/pull/3664) | 2026-12-14 |
 | <sub>mateopinto56-go</sub><br>[opencode-session-tools](https://github.com/mateopinto56-go/opencode-session-tools) | [#10 · Validate SESSION&#95;CAP after parsing CLI arguments](https://github.com/mateopinto56-go/opencode-session-tools/pull/10) | 2026-12-14 |
 | <sub>google</sub><br>[googletest](https://github.com/google/googletest) | [#5209 · Keep ordinary forward slashes readable in JSON reports](https://github.com/google/googletest/pull/5209) | 2026-12-11 |
 | <sub>microsoft</sub><br>[lsprotocol](https://github.com/microsoft/lsprotocol) | [#472 · Expose Rust LSP method names through Display](https://github.com/microsoft/lsprotocol/pull/472) | 2026-12-11 |
 | <sub>microsoft</sub><br>[vscode](https://github.com/microsoft/vscode) | [#353004 · Use the Monaco overflow container for Find widget tooltips](https://github.com/microsoft/vscode/pull/353004) | 2026-12-10 |
 | <sub>meshery</sub><br>[meshery](https://github.com/meshery/meshery) | [#24400 · &#91;Models&#93; Add VaultAuth reference relationships to Vault Secrets model](https://github.com/meshery/meshery/pull/24400) | 2026-12-09 |
-| <sub>sugarlabs</sub><br>[musicblocks](https://github.com/sugarlabs/musicblocks) | [#10619 · docs&#58; fix spelling typos across user guide and developer docs](https://github.com/sugarlabs/musicblocks/pull/10619) | 2026-12-01 |
 
 <details>
-<summary><strong>Merged (21)</strong></summary>
+<summary><strong>Merged (22)</strong></summary>
 
 | Repository | Pull request | Updated (UTC) |
 | :--- | :--- | :--- |
+| <sub>elastic</sub><br>[ecs](https://github.com/elastic/ecs) | [#2735 · Preserve the Elasticsearch doc&#95;values default](https://github.com/elastic/ecs/pull/2735) | 2026-12-17 |
 | <sub>szamski</sub><br>[ripperdoc-tui](https://github.com/szamski/ripperdoc-tui) | [#5 · fix&#40;cli&#41;&#58; report the rip client version](https://github.com/szamski/ripperdoc-tui/pull/5) | 2026-12-14 |
 | <sub>mateopinto56-go</sub><br>[read-check](https://github.com/mateopinto56-go/read-check) | [#10 · Return success for explicit help flags](https://github.com/mateopinto56-go/read-check/pull/10) | 2026-12-13 |
 | <sub>sugarlabs</sub><br>[musicblocks](https://github.com/sugarlabs/musicblocks) | [#10621 · docs&#58; fix broken links&#44; paths&#44; and file references](https://github.com/sugarlabs/musicblocks/pull/10621) | 2026-12-12 |
@@ -62,10 +65,14 @@ Two of my favorite merged contributions fixed small details that users notice. I
 </details>
 
 <details>
-<summary><strong>Closed without merging (16)</strong></summary>
+<summary><strong>Closed without merging (17)</strong></summary>
 
 | Repository | Pull request | Updated (UTC) |
 | :--- | :--- | :--- |
+| <sub>vikas0799</sub><br>[staynest](https://github.com/vikas0799/staynest) | [#213 · &#91;Roll 37 &#93;fix&#40;37&#41;&#58; validate listing form fields](https://github.com/vikas0799/staynest/pull/213) | 2026-12-17 |
+| <sub>vikas0799</sub><br>[staynest](https://github.com/vikas0799/staynest) | [#284 · &#40;Roll No&#58; 37&#41; feat&#40;listings&#41;&#58; add image gallery](https://github.com/vikas0799/staynest/pull/284) | 2026-12-17 |
+| <sub>vikas0799</sub><br>[staynest](https://github.com/vikas0799/staynest) | [#281 · &#40;Roll No&#58; 37&#41; feat&#40;ui&#41;&#58; add listing skeleton cards](https://github.com/vikas0799/staynest/pull/281) | 2026-12-17 |
+| <sub>sugarlabs</sub><br>[musicblocks](https://github.com/sugarlabs/musicblocks) | [#10619 · docs&#58; fix spelling typos across user guide and developer docs](https://github.com/sugarlabs/musicblocks/pull/10619) | 2026-12-17 |
 | <sub>floor</sub><br>[material](https://github.com/floor/material) | [#1200 · Test the large FAB container corner](https://github.com/floor/material/pull/1200) | 2026-12-12 |
 | <sub>nicitaacom</sub><br>[23_store](https://github.com/nicitaacom/23_store) | [#123 · fix&#58; keep storefront visible until the new year backdrop mounts](https://github.com/nicitaacom/23_store/pull/123) | 2026-12-11 |
 | <sub>sugarlabs</sub><br>[musicblocks](https://github.com/sugarlabs/musicblocks) | [#10617 · docs&#58; clarify Jest coverage defaults and focused testing workflow](https://github.com/sugarlabs/musicblocks/pull/10617) | 2026-12-08 |
@@ -73,13 +80,10 @@ Two of my favorite merged contributions fixed small details that users notice. I
 | <sub>kittenluv1</sub><br>[clubhouse](https://github.com/kittenluv1/clubhouse) | [#490 · Fix duplicate club ID lookup in ReviewForm &#40;&#35;470&#41;](https://github.com/kittenluv1/clubhouse/pull/490) | 2026-11-29 |
 | <sub>sugarlabs</sub><br>[musicblocks](https://github.com/sugarlabs/musicblocks) | [#10620 · docs&#58; remove removed note&#45;creation keyboard shortcuts from guide](https://github.com/sugarlabs/musicblocks/pull/10620) | 2026-11-26 |
 | <sub>vikas0799</sub><br>[staynest](https://github.com/vikas0799/staynest) | [#285 · &#40;Roll No&#58; 37&#41; feat&#40;listings&#41;&#58; add stay location map](https://github.com/vikas0799/staynest/pull/285) | 2026-10-05 |
-| <sub>vikas0799</sub><br>[staynest](https://github.com/vikas0799/staynest) | [#284 · &#40;Roll No&#58; 37&#41; feat&#40;listings&#41;&#58; add image gallery](https://github.com/vikas0799/staynest/pull/284) | 2026-10-05 |
-| <sub>vikas0799</sub><br>[staynest](https://github.com/vikas0799/staynest) | [#281 · &#40;Roll No&#58; 37&#41; feat&#40;ui&#41;&#58; add listing skeleton cards](https://github.com/vikas0799/staynest/pull/281) | 2026-10-05 |
 | <sub>vikas0799</sub><br>[staynest](https://github.com/vikas0799/staynest) | [#280 · &#40;Roll No&#58; 37&#41; fix&#40;ui&#41;&#58; improve mobile responsiveness](https://github.com/vikas0799/staynest/pull/280) | 2026-10-05 |
 | <sub>vikas0799</sub><br>[staynest](https://github.com/vikas0799/staynest) | [#275 · &#40;Roll No&#58; 37&#41; fix&#40;search&#41;&#58; escape regex input](https://github.com/vikas0799/staynest/pull/275) | 2026-10-05 |
 | <sub>vikas0799</sub><br>[staynest](https://github.com/vikas0799/staynest) | [#215 · &#91;Roll 37&#93;fix&#40;t37&#41;&#58; confirm booking cancellation](https://github.com/vikas0799/staynest/pull/215) | 2026-10-05 |
 | <sub>vikas0799</sub><br>[staynest](https://github.com/vikas0799/staynest) | [#229 · &#91;Roll 37&#93; fix&#40;37&#41;&#58; add listing form validation](https://github.com/vikas0799/staynest/pull/229) | 2026-10-05 |
-| <sub>vikas0799</sub><br>[staynest](https://github.com/vikas0799/staynest) | [#213 · &#91;Roll 37 &#93;fix&#40;37&#41;&#58; validate listing form fields](https://github.com/vikas0799/staynest/pull/213) | 2026-10-05 |
 | <sub>vikas0799</sub><br>[staynest](https://github.com/vikas0799/staynest) | [#249 · &#91;Roll 37&#93; fix&#40;booking&#41;&#58; prevent past check&#45;in dates](https://github.com/vikas0799/staynest/pull/249) | 2026-10-05 |
 | <sub>vikas0799</sub><br>[staynest](https://github.com/vikas0799/staynest) | [#211 · &#91;Roll 37&#93;&#58; add screenshots and demo gif](https://github.com/vikas0799/staynest/pull/211) | 2026-10-05 |
 
