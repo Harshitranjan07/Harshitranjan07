@@ -55,6 +55,16 @@ function table(items) {
   return rows.join('\n');
 }
 
+function summaryCards(counts) {
+  const cards = counts.map((n, i) => '<td align="center" width="50%"><strong>' + n +
+    '</strong><br><sub>' + statuses[i] + '</sub></td>');
+  return ['<table>',
+    '<tr><th colspan="2" align="left">Pull request activity</th></tr>',
+    '<tr>' + cards[0] + cards[1] + '</tr>',
+    '<tr>' + cards[2] + cards[3] + '</tr>',
+    '</table>'].join('\n');
+}
+
 function render(items) {
   const groups = [[], [], [], []];
   const seen = new Set();
@@ -74,9 +84,8 @@ function render(items) {
     }
   }
   const counts = [items.length, ...groups.slice(1).map(g => g.length)];
-  const alt = counts.map((n, i) => n + ' ' + (i ? statuses[i].toLowerCase() : 'public PRs')).join(', ');
   const lines = [
-    '![' + alt + '](https://raw.githubusercontent.com/Harshitranjan07/Harshitranjan07/main/assets/pull-requests.svg?layout=cards-v2&counts=' + counts.join('-') + ')',
+    summaryCards(counts),
     filters.map((filter, i) => '[' + statuses[i] + '](' + searchLink(filter) + ')').join(' · '),
     '**' + external + ' merged PRs** across **' + projects.size +
       ' repositories** owned by other people or organizations.',
