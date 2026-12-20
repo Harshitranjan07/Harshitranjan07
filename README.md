@@ -14,7 +14,7 @@ I'm **Harshit**, a B.Tech computer science student in India studying AI and mach
 Two of my favorite merged contributions fixed small details that users notice. In [Carbon for IBM Products](https://github.com/carbon-design-system/ibm-products/pull/10055), I added the missing props for disabling card buttons. In [Claude Tab Label](https://github.com/seuthootDev/claude-tab-label/pull/14), I fixed how short tab titles handle emoji and accented characters.
 
 <!-- PR-DASHBOARD:START -->
-![49 public PRs, 22 merged, 10 open, 17 closed unmerged](./assets/pull-requests.svg)
+![49 public PRs, 22 merged, 10 open, 17 closed unmerged](https://raw.githubusercontent.com/Harshitranjan07/Harshitranjan07/main/assets/pull-requests.svg?layout=cards-v2&counts=49-22-10-17)
 
 [All public PRs](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Apublic%20author%3AHarshitranjan07) · [Merged](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Apublic%20author%3AHarshitranjan07%20is%3Amerged) · [Open](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Apublic%20author%3AHarshitranjan07%20is%3Aopen) · [Closed unmerged](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Apublic%20author%3AHarshitranjan07%20is%3Aclosed%20is%3Aunmerged)
 

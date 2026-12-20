@@ -76,7 +76,7 @@ function render(items) {
   const counts = [items.length, ...groups.slice(1).map(g => g.length)];
   const alt = counts.map((n, i) => n + ' ' + (i ? statuses[i].toLowerCase() : 'public PRs')).join(', ');
   const lines = [
-    '![' + alt + '](./assets/pull-requests.svg)',
+    '![' + alt + '](https://raw.githubusercontent.com/Harshitranjan07/Harshitranjan07/main/assets/pull-requests.svg?layout=cards-v2&counts=' + counts.join('-') + ')',
     filters.map((filter, i) => '[' + statuses[i] + '](' + searchLink(filter) + ')').join(' · '),
     '**' + external + ' merged PRs** across **' + projects.size +
       ' repositories** owned by other people or organizations.',
