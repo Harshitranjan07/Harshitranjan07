@@ -1,17 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 162" width="1000" height="162" role="img">
-<title>48 public PRs, 22 merged, 9 open, 17 closed unmerged</title>
+<title>22 merged PRs, 10 open PRs</title>
 <rect width="1000" height="162" rx="18" fill="#10192f"/>
 <g font-family="system-ui, sans-serif" text-anchor="middle">
-<text x="120" y="66" font-size="46" font-weight="700" fill="#f1f5f9">48</text>
-<text x="120" y="100" font-size="21" fill="#dbe4f6">All public PRs</text>
-<text x="350" y="66" font-size="46" font-weight="700" fill="#b69afa">22</text>
-<text x="350" y="100" font-size="21" fill="#dbe4f6">Merged</text>
-<rect x="34.00" y="128" width="427.17" height="9" fill="#b69afa"/>
-<text x="576" y="66" font-size="46" font-weight="700" fill="#50dfb1">9</text>
-<text x="576" y="100" font-size="21" fill="#dbe4f6">Open</text>
-<rect x="461.17" y="128" width="174.75" height="9" fill="#50dfb1"/>
-<text x="838" y="66" font-size="46" font-weight="700" fill="#fb9e94">17</text>
-<text x="838" y="100" font-size="21" fill="#dbe4f6">Closed unmerged</text>
-<rect x="635.92" y="128" width="330.08" height="9" fill="#fb9e94"/>
+<text x="265" y="66" font-size="46" font-weight="700" fill="#b69afa">22</text>
+<text x="265" y="100" font-size="21" fill="#dbe4f6">Merged</text>
+<rect x="34.00" y="128" width="640.75" height="9" fill="#b69afa"/>
+<text x="735" y="66" font-size="46" font-weight="700" fill="#50dfb1">10</text>
+<text x="735" y="100" font-size="21" fill="#dbe4f6">Open</text>
+<rect x="674.75" y="128" width="291.25" height="9" fill="#50dfb1"/>
 </g>
 </svg>
