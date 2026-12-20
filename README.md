@@ -14,9 +14,9 @@ I'm **Harshit**, a B.Tech computer science student in India studying AI and mach
 Two of my favorite merged contributions fixed small details that users notice. In [Carbon for IBM Products](https://github.com/carbon-design-system/ibm-products/pull/10055), I added the missing props for disabling card buttons. In [Claude Tab Label](https://github.com/seuthootDev/claude-tab-label/pull/14), I fixed how short tab titles handle emoji and accented characters.
 
 <!-- PR-DASHBOARD:START -->
-![22 merged PRs, 10 open PRs](./assets/pull-requests.svg)
+![49 public PRs, 22 merged, 10 open, 17 closed unmerged](./assets/pull-requests.svg)
 
-[Merged](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Apublic%20author%3AHarshitranjan07%20is%3Amerged) · [Open](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Apublic%20author%3AHarshitranjan07%20is%3Aopen)
+[All public PRs](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Apublic%20author%3AHarshitranjan07) · [Merged](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Apublic%20author%3AHarshitranjan07%20is%3Amerged) · [Open](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Apublic%20author%3AHarshitranjan07%20is%3Aopen) · [Closed unmerged](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Apublic%20author%3AHarshitranjan07%20is%3Aclosed%20is%3Aunmerged)
 
 **11 merged PRs** across **9 repositories** owned by other people or organizations.
 
@@ -62,6 +62,31 @@ Two of my favorite merged contributions fixed small details that users notice. I
 | <sub>Harshitranjan07</sub><br>[musicblocks](https://github.com/Harshitranjan07/musicblocks) | [#3 · fix&#40;blocks&#41;&#58; restore boundary&#46;show&#40;&#41; for off&#45;screen blocks](https://github.com/Harshitranjan07/musicblocks/pull/3) | 2026-11-25 |
 | <sub>Harshitranjan07</sub><br>[musicblocks](https://github.com/Harshitranjan07/musicblocks) | [#2 · fix&#40;planet&#41;&#58; guard null this&#46;planet in onConverterLoad](https://github.com/Harshitranjan07/musicblocks/pull/2) | 2026-11-25 |
 | <sub>hub-anand14</sub><br>[-product-review-management-system](https://github.com/hub-anand14/-product-review-management-system) | [#1 · feat&#40;frontend&#41;&#58; implement Product Review Management System UI](https://github.com/hub-anand14/-product-review-management-system/pull/1) | 2026-10-10 |
+
+</details>
+
+<details>
+<summary><strong>Closed without merging (17)</strong></summary>
+
+| Repository | Pull request | Updated (UTC) |
+| :--- | :--- | :--- |
+| <sub>vikas0799</sub><br>[staynest](https://github.com/vikas0799/staynest) | [#213 · &#91;Roll 37 &#93;fix&#40;37&#41;&#58; validate listing form fields](https://github.com/vikas0799/staynest/pull/213) | 2026-12-17 |
+| <sub>vikas0799</sub><br>[staynest](https://github.com/vikas0799/staynest) | [#284 · &#40;Roll No&#58; 37&#41; feat&#40;listings&#41;&#58; add image gallery](https://github.com/vikas0799/staynest/pull/284) | 2026-12-17 |
+| <sub>vikas0799</sub><br>[staynest](https://github.com/vikas0799/staynest) | [#281 · &#40;Roll No&#58; 37&#41; feat&#40;ui&#41;&#58; add listing skeleton cards](https://github.com/vikas0799/staynest/pull/281) | 2026-12-17 |
+| <sub>sugarlabs</sub><br>[musicblocks](https://github.com/sugarlabs/musicblocks) | [#10619 · docs&#58; fix spelling typos across user guide and developer docs](https://github.com/sugarlabs/musicblocks/pull/10619) | 2026-12-17 |
+| <sub>floor</sub><br>[material](https://github.com/floor/material) | [#1200 · Test the large FAB container corner](https://github.com/floor/material/pull/1200) | 2026-12-12 |
+| <sub>nicitaacom</sub><br>[23_store](https://github.com/nicitaacom/23_store) | [#123 · fix&#58; keep storefront visible until the new year backdrop mounts](https://github.com/nicitaacom/23_store/pull/123) | 2026-12-11 |
+| <sub>sugarlabs</sub><br>[musicblocks](https://github.com/sugarlabs/musicblocks) | [#10617 · docs&#58; clarify Jest coverage defaults and focused testing workflow](https://github.com/sugarlabs/musicblocks/pull/10617) | 2026-12-08 |
+| <sub>sugarlabs</sub><br>[musicblocks](https://github.com/sugarlabs/musicblocks) | [#10618 · docs&#58; clarify Clear Screen behavior in Canvas Toolbar](https://github.com/sugarlabs/musicblocks/pull/10618) | 2026-12-04 |
+| <sub>kittenluv1</sub><br>[clubhouse](https://github.com/kittenluv1/clubhouse) | [#490 · Fix duplicate club ID lookup in ReviewForm &#40;&#35;470&#41;](https://github.com/kittenluv1/clubhouse/pull/490) | 2026-11-29 |
+| <sub>sugarlabs</sub><br>[musicblocks](https://github.com/sugarlabs/musicblocks) | [#10620 · docs&#58; remove removed note&#45;creation keyboard shortcuts from guide](https://github.com/sugarlabs/musicblocks/pull/10620) | 2026-11-26 |
+| <sub>vikas0799</sub><br>[staynest](https://github.com/vikas0799/staynest) | [#285 · &#40;Roll No&#58; 37&#41; feat&#40;listings&#41;&#58; add stay location map](https://github.com/vikas0799/staynest/pull/285) | 2026-10-05 |
+| <sub>vikas0799</sub><br>[staynest](https://github.com/vikas0799/staynest) | [#280 · &#40;Roll No&#58; 37&#41; fix&#40;ui&#41;&#58; improve mobile responsiveness](https://github.com/vikas0799/staynest/pull/280) | 2026-10-05 |
+| <sub>vikas0799</sub><br>[staynest](https://github.com/vikas0799/staynest) | [#275 · &#40;Roll No&#58; 37&#41; fix&#40;search&#41;&#58; escape regex input](https://github.com/vikas0799/staynest/pull/275) | 2026-10-05 |
+| <sub>vikas0799</sub><br>[staynest](https://github.com/vikas0799/staynest) | [#215 · &#91;Roll 37&#93;fix&#40;t37&#41;&#58; confirm booking cancellation](https://github.com/vikas0799/staynest/pull/215) | 2026-10-05 |
+| <sub>vikas0799</sub><br>[staynest](https://github.com/vikas0799/staynest) | [#229 · &#91;Roll 37&#93; fix&#40;37&#41;&#58; add listing form validation](https://github.com/vikas0799/staynest/pull/229) | 2026-10-05 |
+| <sub>vikas0799</sub><br>[staynest](https://github.com/vikas0799/staynest) | [#249 · &#91;Roll 37&#93; fix&#40;booking&#41;&#58; prevent past check&#45;in dates](https://github.com/vikas0799/staynest/pull/249) | 2026-10-05 |
+| <sub>vikas0799</sub><br>[staynest](https://github.com/vikas0799/staynest) | [#211 · &#91;Roll 37&#93;&#58; add screenshots and demo gif](https://github.com/vikas0799/staynest/pull/211) | 2026-10-05 |
 
 </details>
 <!-- PR-DASHBOARD:END -->
