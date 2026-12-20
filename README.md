@@ -16,24 +16,26 @@ Two of my favorite merged contributions fixed small details that users notice. I
 <!-- PR-DASHBOARD:START -->
 <table width="100%">
 <tr><th colspan="2" align="left">Pull request activity</th></tr>
-<tr><td align="center" width="420"><h2>49</h2><strong>All public PRs</strong></td><td align="center" width="420"><h2>22</h2><strong>Merged</strong></td></tr>
-<tr><td align="center" width="420"><h2>10</h2><strong>Open</strong></td><td align="center" width="420"><h2>17</h2><strong>Closed unmerged</strong></td></tr>
+<tr><td align="center" width="420"><h2>51</h2><strong>All public PRs</strong></td><td align="center" width="420"><h2>22</h2><strong>Merged</strong></td></tr>
+<tr><td align="center" width="420"><h2>12</h2><strong>Open</strong></td><td align="center" width="420"><h2>17</h2><strong>Closed unmerged</strong></td></tr>
 </table>
 
 [All public PRs](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Apublic%20author%3AHarshitranjan07) · [Merged](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Apublic%20author%3AHarshitranjan07%20is%3Amerged) · [Open](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Apublic%20author%3AHarshitranjan07%20is%3Aopen) · [Closed unmerged](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Apublic%20author%3AHarshitranjan07%20is%3Aclosed%20is%3Aunmerged)
 
 **11 merged PRs** across **9 repositories** owned by other people or organizations.
 
-### Open pull requests (10)
+### Open pull requests (12)
 
 | Repository | Pull request | Updated (UTC) |
 | :--- | :--- | :--- |
+| <sub>mateopinto56-go</sub><br>[opencode-session-tools](https://github.com/mateopinto56-go/opencode-session-tools) | [#10 · Validate SESSION&#95;CAP after parsing CLI arguments](https://github.com/mateopinto56-go/opencode-session-tools/pull/10) | 2026-12-20 |
+| <sub>microsoft</sub><br>[vscode-common-python-lsp](https://github.com/microsoft/vscode-common-python-lsp) | [#172 · Preserve the parent environment for path&#45;mode tools](https://github.com/microsoft/vscode-common-python-lsp/pull/172) | 2026-12-20 |
+| <sub>microsoft</sub><br>[vscode-common-python-lsp](https://github.com/microsoft/vscode-common-python-lsp) | [#171 · Respect Python&#39;s interpreter selection setting](https://github.com/microsoft/vscode-common-python-lsp/pull/171) | 2026-12-20 |
 | <sub>elastic</sub><br>[ecs](https://github.com/elastic/ecs) | [#2734 · Clarify the data stream namespace byte limit](https://github.com/elastic/ecs/pull/2734) | 2026-12-20 |
 | <sub>carbon-design-system</sub><br>[carbon-components-angular](https://github.com/carbon-design-system/carbon-components-angular) | [#3668 · fix&#40;datepicker&#41;&#58; restore forward Tab navigation](https://github.com/carbon-design-system/carbon-components-angular/pull/3668) | 2026-12-20 |
 | <sub>carbon-design-system</sub><br>[carbon-components-angular](https://github.com/carbon-design-system/carbon-components-angular) | [#3667 · fix&#40;datepicker&#41;&#58; sync native mobile disabled state](https://github.com/carbon-design-system/carbon-components-angular/pull/3667) | 2026-12-17 |
 | <sub>microsoft</sub><br>[lsprotocol](https://github.com/microsoft/lsprotocol) | [#473 · Export Rust LSPObject and LSPArray aliases](https://github.com/microsoft/lsprotocol/pull/473) | 2026-12-17 |
 | <sub>carbon-design-system</sub><br>[carbon-components-angular](https://github.com/carbon-design-system/carbon-components-angular) | [#3664 · fix&#40;header&#41;&#58; avoid invalid accessible labels](https://github.com/carbon-design-system/carbon-components-angular/pull/3664) | 2026-12-14 |
-| <sub>mateopinto56-go</sub><br>[opencode-session-tools](https://github.com/mateopinto56-go/opencode-session-tools) | [#10 · Validate SESSION&#95;CAP after parsing CLI arguments](https://github.com/mateopinto56-go/opencode-session-tools/pull/10) | 2026-12-14 |
 | <sub>google</sub><br>[googletest](https://github.com/google/googletest) | [#5209 · Keep ordinary forward slashes readable in JSON reports](https://github.com/google/googletest/pull/5209) | 2026-12-11 |
 | <sub>microsoft</sub><br>[lsprotocol](https://github.com/microsoft/lsprotocol) | [#472 · Expose Rust LSP method names through Display](https://github.com/microsoft/lsprotocol/pull/472) | 2026-12-11 |
 | <sub>microsoft</sub><br>[vscode](https://github.com/microsoft/vscode) | [#353004 · Use the Monaco overflow container for Find widget tooltips](https://github.com/microsoft/vscode/pull/353004) | 2026-12-10 |
