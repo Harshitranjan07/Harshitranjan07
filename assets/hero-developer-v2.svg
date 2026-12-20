@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 266" width="1000" height="266" role="img" aria-labelledby="title desc">
+<title id="title">Harshit Ranjan — Full-stack developer</title>
+<desc id="desc">Open source, web apps and applied AI. Open to internships and collaboration.</desc>
+<defs>
+  <linearGradient id="bg"><stop stop-color="#080e19"/><stop offset="1" stop-color="#151d37"/></linearGradient>
+  <linearGradient id="edge"><stop stop-color="#63e3dc"/><stop offset="1" stop-color="#a99bff"/></linearGradient>
+  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#8495c5" opacity=".22"/></pattern>
+</defs>
+<rect x="1" y="1" width="998" height="264" rx="20" fill="url(#bg)" stroke="#2d395c" stroke-width="2"/>
+<rect x="640" y="17" width="340" height="232" rx="16" fill="url(#dots)"/>
+<rect x="45" y="46" width="52" height="4" rx="2" fill="url(#edge)"/>
+<g font-family="system-ui, sans-serif">
+  <text x="44" y="113" font-size="62" font-weight="760" letter-spacing="-1" fill="#f2f6fc">Harshit Ranjan</text>
+  <text x="47" y="155" font-size="28" font-weight="620" fill="#aab9e8">Full-stack developer</text>
+  <text x="47" y="190" font-size="20" fill="#ccdaee">Open source · Web apps · Applied AI</text>
+  <circle cx="53" cy="228" r="5" fill="#63e3dc"/>
+  <text x="68" y="235" font-size="19" font-weight="560" fill="#dce8f8">Open to internships and collaboration</text>
+</g>
+<g transform="translate(661 55)">
+  <rect x="0" y="0" width="290" height="156" rx="16" fill="#101a30" stroke="#45547a" stroke-width="2"/>
+  <path d="M1 36H289" fill="none" stroke="#38476e"/>
+  <circle cx="20" cy="18" r="4" fill="#63e3dc"/><circle cx="34" cy="18" r="4" fill="#8cb6e8"/><circle cx="48" cy="18" r="4" fill="#a99bff"/>
+  <g fill="none" stroke="url(#edge)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M116 73L94 92L116 111M177 73L199 92L177 111M154 67L137 117"/>
+  </g>
+  <path d="M117 132H175" stroke="#45547a" stroke-width="3" stroke-linecap="round"/>
+</g>
+</svg>

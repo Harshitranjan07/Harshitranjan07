@@ -1,4 +1,4 @@
-<a href="https://harshitranjan.in/"><img width="100%" src="./assets/hero.svg" alt="Harshit Ranjan — Full-stack development, open source and applied AI. Open to internships and collaboration."></a>
+<a href="https://harshitranjan.in/"><img width="100%" src="./assets/hero-developer-v2.svg" alt="Harshit Ranjan — Full-stack developer building web apps, open source and applied AI."></a>
 
 <p align="center">
   <strong><a href="https://harshitranjan.in/">Portfolio</a></strong> &nbsp; · &nbsp;
