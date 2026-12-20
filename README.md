@@ -14,10 +14,10 @@ I'm **Harshit**, a B.Tech computer science student in India studying AI and mach
 Two of my favorite merged contributions fixed small details that users notice. In [Carbon for IBM Products](https://github.com/carbon-design-system/ibm-products/pull/10055), I added the missing props for disabling card buttons. In [Claude Tab Label](https://github.com/seuthootDev/claude-tab-label/pull/14), I fixed how short tab titles handle emoji and accented characters.
 
 <!-- PR-DASHBOARD:START -->
-<table>
+<table width="100%">
 <tr><th colspan="2" align="left">Pull request activity</th></tr>
-<tr><td align="center" width="50%"><strong>49</strong><br><sub>All public PRs</sub></td><td align="center" width="50%"><strong>22</strong><br><sub>Merged</sub></td></tr>
-<tr><td align="center" width="50%"><strong>10</strong><br><sub>Open</sub></td><td align="center" width="50%"><strong>17</strong><br><sub>Closed unmerged</sub></td></tr>
+<tr><td align="center" width="420"><h2>49</h2><strong>All public PRs</strong></td><td align="center" width="420"><h2>22</h2><strong>Merged</strong></td></tr>
+<tr><td align="center" width="420"><h2>10</h2><strong>Open</strong></td><td align="center" width="420"><h2>17</h2><strong>Closed unmerged</strong></td></tr>
 </table>
 
 [All public PRs](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Apublic%20author%3AHarshitranjan07) · [Merged](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Apublic%20author%3AHarshitranjan07%20is%3Amerged) · [Open](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Apublic%20author%3AHarshitranjan07%20is%3Aopen) · [Closed unmerged](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Apublic%20author%3AHarshitranjan07%20is%3Aclosed%20is%3Aunmerged)

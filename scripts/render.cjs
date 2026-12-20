@@ -56,9 +56,9 @@ function table(items) {
 }
 
 function summaryCards(counts) {
-  const cards = counts.map((n, i) => '<td align="center" width="50%"><strong>' + n +
-    '</strong><br><sub>' + statuses[i] + '</sub></td>');
-  return ['<table>',
+  const cards = counts.map((n, i) => '<td align="center" width="420"><h2>' + n +
+    '</h2><strong>' + statuses[i] + '</strong></td>');
+  return ['<table width="100%">',
     '<tr><th colspan="2" align="left">Pull request activity</th></tr>',
     '<tr>' + cards[0] + cards[1] + '</tr>',
     '<tr>' + cards[2] + cards[3] + '</tr>',
