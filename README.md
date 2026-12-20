@@ -24,8 +24,8 @@ Two of my favorite merged contributions fixed small details that users notice. I
 
 | Repository | Pull request | Updated (UTC) |
 | :--- | :--- | :--- |
+| <sub>elastic</sub><br>[ecs](https://github.com/elastic/ecs) | [#2734 · Clarify the data stream namespace byte limit](https://github.com/elastic/ecs/pull/2734) | 2026-12-20 |
 | <sub>carbon-design-system</sub><br>[carbon-components-angular](https://github.com/carbon-design-system/carbon-components-angular) | [#3668 · fix&#40;datepicker&#41;&#58; restore forward Tab navigation](https://github.com/carbon-design-system/carbon-components-angular/pull/3668) | 2026-12-20 |
-| <sub>elastic</sub><br>[ecs](https://github.com/elastic/ecs) | [#2734 · Clarify the data stream namespace byte limit](https://github.com/elastic/ecs/pull/2734) | 2026-12-17 |
 | <sub>carbon-design-system</sub><br>[carbon-components-angular](https://github.com/carbon-design-system/carbon-components-angular) | [#3667 · fix&#40;datepicker&#41;&#58; sync native mobile disabled state](https://github.com/carbon-design-system/carbon-components-angular/pull/3667) | 2026-12-17 |
 | <sub>microsoft</sub><br>[lsprotocol](https://github.com/microsoft/lsprotocol) | [#473 · Export Rust LSPObject and LSPArray aliases](https://github.com/microsoft/lsprotocol/pull/473) | 2026-12-17 |
 | <sub>carbon-design-system</sub><br>[carbon-components-angular](https://github.com/carbon-design-system/carbon-components-angular) | [#3664 · fix&#40;header&#41;&#58; avoid invalid accessible labels](https://github.com/carbon-design-system/carbon-components-angular/pull/3664) | 2026-12-14 |
