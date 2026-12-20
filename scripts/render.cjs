@@ -11,24 +11,27 @@ function searchLink(filter) {
 
 function chart(counts) {
   const labels = counts.map((n, i) => n + ' ' + (i ? statuses[i].toLowerCase() : 'public PRs'));
+  const cardLabels = ['Public PRs', 'Merged', 'Open', 'Closed unmerged'];
+  const layout = [[24, 70], [370, 70], [24, 166], [370, 166]];
   const svg = [
-    '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 162" width="1000" height="162" role="img">',
-    '<title>' + labels.join(', ') + '</title>',
-    '<rect width="1000" height="162" rx="18" fill="#10192f"/>',
-    '<g font-family="system-ui, sans-serif" text-anchor="middle">'
+    '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 272" width="720" height="272" role="img" aria-labelledby="pr-title">',
+    '<title id="pr-title">' + labels.join(', ') + '</title>',
+    '<defs><linearGradient id="bg"><stop stop-color="#080d19"/><stop offset="1" stop-color="#19234a"/></linearGradient><linearGradient id="accent"><stop stop-color="#38bdf8"/><stop offset="1" stop-color="#a78bfa"/></linearGradient></defs>',
+    '<rect x="1" y="1" width="718" height="270" rx="19" fill="url(#bg)" stroke="#34446d" stroke-width="2"/>',
+    '<g font-family="system-ui, sans-serif">',
+    '<text x="27" y="45" font-size="26" font-weight="650" fill="#f1f5f9">Pull request activity</text>',
+    '<path d="M27 56H120" stroke="url(#accent)" stroke-width="3" stroke-linecap="round"/>'
   ];
-  let x = 34;
   counts.forEach((n, i) => {
-    const center = [120, 350, 576, 838][i];
+    const [x, y] = layout[i];
     svg.push(
-      '<text x="' + center + '" y="66" font-size="46" font-weight="700" fill="' + colors[i] + '">' + n + '</text>',
-      '<text x="' + center + '" y="100" font-size="21" fill="#dbe4f6">' + statuses[i] + '</text>'
+      '<g transform="translate(' + x + ' ' + y + ')">',
+      '<rect width="326" height="82" rx="12" fill="#101a30" stroke="#34446d"/>',
+      '<circle cx="20" cy="41" r="4" fill="' + colors[i] + '"/>',
+      '<text x="34" y="49" font-size="23" font-weight="510" fill="#dbe4f6">' + cardLabels[i] + '</text>',
+      '<text x="302" y="55" text-anchor="end" font-size="38" font-weight="730" fill="' + colors[i] + '">' + n + '</text>',
+      '</g>'
     );
-    if (i && n) {
-      const width = 932 * n / counts[0];
-      svg.push('<rect x="' + x.toFixed(2) + '" y="128" width="' + width.toFixed(2) + '" height="9" fill="' + colors[i] + '"/>');
-      x += width;
-    }
   });
   return svg.concat('</g>', '</svg>', '').join('\n');
 }
