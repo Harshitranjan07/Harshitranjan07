@@ -16,18 +16,19 @@ Two of my favorite merged contributions fixed small details that users notice. I
 <!-- PR-DASHBOARD:START -->
 <table width="100%">
 <tr><th colspan="2" align="left">Pull request activity</th></tr>
-<tr><td align="center" width="420"><h2>51</h2><strong>All public PRs</strong></td><td align="center" width="420"><h2>22</h2><strong>Merged</strong></td></tr>
-<tr><td align="center" width="420"><h2>12</h2><strong>Open</strong></td><td align="center" width="420"><h2>17</h2><strong>Closed unmerged</strong></td></tr>
+<tr><td align="center" width="420"><h2>52</h2><strong>All public PRs</strong></td><td align="center" width="420"><h2>22</h2><strong>Merged</strong></td></tr>
+<tr><td align="center" width="420"><h2>13</h2><strong>Open</strong></td><td align="center" width="420"><h2>17</h2><strong>Closed unmerged</strong></td></tr>
 </table>
 
 [All public PRs](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Apublic%20author%3AHarshitranjan07) · [Merged](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Apublic%20author%3AHarshitranjan07%20is%3Amerged) · [Open](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Apublic%20author%3AHarshitranjan07%20is%3Aopen) · [Closed unmerged](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Apublic%20author%3AHarshitranjan07%20is%3Aclosed%20is%3Aunmerged)
 
 **11 merged PRs** across **9 repositories** owned by other people or organizations.
 
-### Open pull requests (12)
+### Open pull requests (13)
 
 | Repository | Pull request | Updated (UTC) |
 | :--- | :--- | :--- |
+| <sub>hashicorp</sub><br>[terraform-provider-random](https://github.com/hashicorp/terraform-provider-random) | [#837 · docs&#58; clarify random password and string character pools](https://github.com/hashicorp/terraform-provider-random/pull/837) | 2026-12-22 |
 | <sub>mateopinto56-go</sub><br>[opencode-session-tools](https://github.com/mateopinto56-go/opencode-session-tools) | [#10 · Validate SESSION&#95;CAP after parsing CLI arguments](https://github.com/mateopinto56-go/opencode-session-tools/pull/10) | 2026-12-21 |
 | <sub>microsoft</sub><br>[vscode-common-python-lsp](https://github.com/microsoft/vscode-common-python-lsp) | [#172 · Preserve the parent environment for path&#45;mode tools](https://github.com/microsoft/vscode-common-python-lsp/pull/172) | 2026-12-20 |
 | <sub>microsoft</sub><br>[vscode-common-python-lsp](https://github.com/microsoft/vscode-common-python-lsp) | [#171 · Respect Python&#39;s interpreter selection setting](https://github.com/microsoft/vscode-common-python-lsp/pull/171) | 2026-12-20 |
