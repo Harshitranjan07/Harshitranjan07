@@ -28,8 +28,8 @@ Two of my favorite merged contributions fixed small details that users notice. I
 
 | Repository | Pull request | Updated (UTC) |
 | :--- | :--- | :--- |
+| <sub>mateopinto56-go</sub><br>[opencode-session-tools](https://github.com/mateopinto56-go/opencode-session-tools) | [#10 · Validate SESSION&#95;CAP after parsing CLI arguments](https://github.com/mateopinto56-go/opencode-session-tools/pull/10) | 2026-12-22 |
 | <sub>hashicorp</sub><br>[terraform-provider-random](https://github.com/hashicorp/terraform-provider-random) | [#837 · docs&#58; clarify random password and string character pools](https://github.com/hashicorp/terraform-provider-random/pull/837) | 2026-12-22 |
-| <sub>mateopinto56-go</sub><br>[opencode-session-tools](https://github.com/mateopinto56-go/opencode-session-tools) | [#10 · Validate SESSION&#95;CAP after parsing CLI arguments](https://github.com/mateopinto56-go/opencode-session-tools/pull/10) | 2026-12-21 |
 | <sub>microsoft</sub><br>[vscode-common-python-lsp](https://github.com/microsoft/vscode-common-python-lsp) | [#172 · Preserve the parent environment for path&#45;mode tools](https://github.com/microsoft/vscode-common-python-lsp/pull/172) | 2026-12-20 |
 | <sub>microsoft</sub><br>[vscode-common-python-lsp](https://github.com/microsoft/vscode-common-python-lsp) | [#171 · Respect Python&#39;s interpreter selection setting](https://github.com/microsoft/vscode-common-python-lsp/pull/171) | 2026-12-20 |
 | <sub>elastic</sub><br>[ecs](https://github.com/elastic/ecs) | [#2734 · Clarify the data stream namespace byte limit](https://github.com/elastic/ecs/pull/2734) | 2026-12-20 |
