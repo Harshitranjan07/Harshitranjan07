@@ -16,18 +16,23 @@ Two of my favorite merged contributions fixed small details that users notice. I
 <!-- PR-DASHBOARD:START -->
 <table width="100%">
 <tr><th colspan="2" align="left">Pull request activity</th></tr>
-<tr><td align="center" width="420"><h2>52</h2><strong>All public PRs</strong></td><td align="center" width="420"><h2>22</h2><strong>Merged</strong></td></tr>
-<tr><td align="center" width="420"><h2>13</h2><strong>Open</strong></td><td align="center" width="420"><h2>17</h2><strong>Closed unmerged</strong></td></tr>
+<tr><td align="center" width="420"><h2>57</h2><strong>All public PRs</strong></td><td align="center" width="420"><h2>22</h2><strong>Merged</strong></td></tr>
+<tr><td align="center" width="420"><h2>18</h2><strong>Open</strong></td><td align="center" width="420"><h2>17</h2><strong>Closed unmerged</strong></td></tr>
 </table>
 
 [All public PRs](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Apublic%20author%3AHarshitranjan07) · [Merged](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Apublic%20author%3AHarshitranjan07%20is%3Amerged) · [Open](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Apublic%20author%3AHarshitranjan07%20is%3Aopen) · [Closed unmerged](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Apublic%20author%3AHarshitranjan07%20is%3Aclosed%20is%3Aunmerged)
 
 **11 merged PRs** across **9 repositories** owned by other people or organizations.
 
-### Open pull requests (13)
+### Open pull requests (18)
 
 | Repository | Pull request | Updated (UTC) |
 | :--- | :--- | :--- |
+| <sub>elastic</sub><br>[ecs](https://github.com/elastic/ecs) | [#2744 · Document reusable&#46;order for chained field set reuse](https://github.com/elastic/ecs/pull/2744) | 2026-12-23 |
+| <sub>microsoft</sub><br>[TypeScript-TmLanguage](https://github.com/microsoft/TypeScript-TmLanguage) | [#1088 · Fix generic constructor expression highlighting without arguments](https://github.com/microsoft/TypeScript-TmLanguage/pull/1088) | 2026-12-23 |
+| <sub>elastic</sub><br>[ecs](https://github.com/elastic/ecs) | [#2743 · Avoid duplicate self&#45;nesting entries in generated field reference docs](https://github.com/elastic/ecs/pull/2743) | 2026-12-23 |
+| <sub>microsoft</sub><br>[vscode-markdown-tm-grammar](https://github.com/microsoft/vscode-markdown-tm-grammar) | [#213 · Fix inconsistent footnote definition scopes](https://github.com/microsoft/vscode-markdown-tm-grammar/pull/213) | 2026-12-23 |
+| <sub>elastic</sub><br>[ecs](https://github.com/elastic/ecs) | [#2742 · Clarify recommended hash value formatting](https://github.com/elastic/ecs/pull/2742) | 2026-12-23 |
 | <sub>mateopinto56-go</sub><br>[opencode-session-tools](https://github.com/mateopinto56-go/opencode-session-tools) | [#10 · Validate SESSION&#95;CAP after parsing CLI arguments](https://github.com/mateopinto56-go/opencode-session-tools/pull/10) | 2026-12-22 |
 | <sub>hashicorp</sub><br>[terraform-provider-random](https://github.com/hashicorp/terraform-provider-random) | [#837 · docs&#58; clarify random password and string character pools](https://github.com/hashicorp/terraform-provider-random/pull/837) | 2026-12-22 |
 | <sub>microsoft</sub><br>[vscode-common-python-lsp](https://github.com/microsoft/vscode-common-python-lsp) | [#172 · Preserve the parent environment for path&#45;mode tools](https://github.com/microsoft/vscode-common-python-lsp/pull/172) | 2026-12-20 |
