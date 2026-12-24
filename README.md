@@ -16,18 +16,19 @@ Two of my favorite merged contributions fixed small details that users notice. I
 <!-- PR-DASHBOARD:START -->
 <table width="100%">
 <tr><th colspan="2" align="left">Pull request activity</th></tr>
-<tr><td align="center" width="420"><h2>57</h2><strong>All public PRs</strong></td><td align="center" width="420"><h2>22</h2><strong>Merged</strong></td></tr>
-<tr><td align="center" width="420"><h2>18</h2><strong>Open</strong></td><td align="center" width="420"><h2>17</h2><strong>Closed unmerged</strong></td></tr>
+<tr><td align="center" width="420"><h2>58</h2><strong>All public PRs</strong></td><td align="center" width="420"><h2>22</h2><strong>Merged</strong></td></tr>
+<tr><td align="center" width="420"><h2>19</h2><strong>Open</strong></td><td align="center" width="420"><h2>17</h2><strong>Closed unmerged</strong></td></tr>
 </table>
 
 [All public PRs](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Apublic%20author%3AHarshitranjan07) · [Merged](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Apublic%20author%3AHarshitranjan07%20is%3Amerged) · [Open](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Apublic%20author%3AHarshitranjan07%20is%3Aopen) · [Closed unmerged](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Apublic%20author%3AHarshitranjan07%20is%3Aclosed%20is%3Aunmerged)
 
 **11 merged PRs** across **9 repositories** owned by other people or organizations.
 
-### Open pull requests (18)
+### Open pull requests (19)
 
 | Repository | Pull request | Updated (UTC) |
 | :--- | :--- | :--- |
+| <sub>microsoft</sub><br>[openaivec](https://github.com/microsoft/openaivec) | [#325 · Fix release asset verification outside a Git checkout](https://github.com/microsoft/openaivec/pull/325) | 2026-12-24 |
 | <sub>elastic</sub><br>[ecs](https://github.com/elastic/ecs) | [#2744 · Document reusable&#46;order for chained field set reuse](https://github.com/elastic/ecs/pull/2744) | 2026-12-23 |
 | <sub>microsoft</sub><br>[TypeScript-TmLanguage](https://github.com/microsoft/TypeScript-TmLanguage) | [#1088 · Fix generic constructor expression highlighting without arguments](https://github.com/microsoft/TypeScript-TmLanguage/pull/1088) | 2026-12-23 |
 | <sub>elastic</sub><br>[ecs](https://github.com/elastic/ecs) | [#2743 · Avoid duplicate self&#45;nesting entries in generated field reference docs](https://github.com/elastic/ecs/pull/2743) | 2026-12-23 |
