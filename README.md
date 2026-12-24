@@ -16,18 +16,19 @@ Two of my favorite merged contributions fixed small details that users notice. I
 <!-- PR-DASHBOARD:START -->
 <table width="100%">
 <tr><th colspan="2" align="left">Pull request activity</th></tr>
-<tr><td align="center" width="420"><h2>60</h2><strong>All public PRs</strong></td><td align="center" width="420"><h2>24</h2><strong>Merged</strong></td></tr>
-<tr><td align="center" width="420"><h2>19</h2><strong>Open</strong></td><td align="center" width="420"><h2>17</h2><strong>Closed unmerged</strong></td></tr>
+<tr><td align="center" width="420"><h2>61</h2><strong>All public PRs</strong></td><td align="center" width="420"><h2>24</h2><strong>Merged</strong></td></tr>
+<tr><td align="center" width="420"><h2>20</h2><strong>Open</strong></td><td align="center" width="420"><h2>17</h2><strong>Closed unmerged</strong></td></tr>
 </table>
 
 [All public PRs](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Apublic%20author%3AHarshitranjan07) · [Merged](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Apublic%20author%3AHarshitranjan07%20is%3Amerged) · [Open](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Apublic%20author%3AHarshitranjan07%20is%3Aopen) · [Closed unmerged](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Apublic%20author%3AHarshitranjan07%20is%3Aclosed%20is%3Aunmerged)
 
 **13 merged PRs** across **10 repositories** owned by other people or organizations.
 
-### Open pull requests (19)
+### Open pull requests (20)
 
 | Repository | Pull request | Updated (UTC) |
 | :--- | :--- | :--- |
+| <sub>google</sub><br>[textfsm](https://github.com/google/textfsm) | [#178 · Fix missing right&#45;hand join keys before mutating TextTable](https://github.com/google/textfsm/pull/178) | 2026-12-24 |
 | <sub>microsoft</sub><br>[kiota-python](https://github.com/microsoft/kiota-python) | [#979 · fix&#40;form&#41;&#58; use the object writer for serialization start hooks](https://github.com/microsoft/kiota-python/pull/979) | 2026-12-24 |
 | <sub>elastic</sub><br>[ecs](https://github.com/elastic/ecs) | [#2744 · Document reusable&#46;order for chained field set reuse](https://github.com/elastic/ecs/pull/2744) | 2026-12-23 |
 | <sub>microsoft</sub><br>[TypeScript-TmLanguage](https://github.com/microsoft/TypeScript-TmLanguage) | [#1088 · Fix generic constructor expression highlighting without arguments](https://github.com/microsoft/TypeScript-TmLanguage/pull/1088) | 2026-12-23 |
