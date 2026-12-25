@@ -16,18 +16,23 @@ Two of my favorite merged contributions fixed small details that users notice. I
 <!-- PR-DASHBOARD:START -->
 <table width="100%">
 <tr><th colspan="2" align="left">Pull request activity</th></tr>
-<tr><td align="center" width="420"><h2>67</h2><strong>All public PRs</strong></td><td align="center" width="420"><h2>24</h2><strong>Merged</strong></td></tr>
-<tr><td align="center" width="420"><h2>26</h2><strong>Open</strong></td><td align="center" width="420"><h2>17</h2><strong>Closed unmerged</strong></td></tr>
+<tr><td align="center" width="420"><h2>72</h2><strong>All public PRs</strong></td><td align="center" width="420"><h2>24</h2><strong>Merged</strong></td></tr>
+<tr><td align="center" width="420"><h2>31</h2><strong>Open</strong></td><td align="center" width="420"><h2>17</h2><strong>Closed unmerged</strong></td></tr>
 </table>
 
 [All public PRs](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Apublic%20author%3AHarshitranjan07) · [Merged](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Apublic%20author%3AHarshitranjan07%20is%3Amerged) · [Open](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Apublic%20author%3AHarshitranjan07%20is%3Aopen) · [Closed unmerged](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Apublic%20author%3AHarshitranjan07%20is%3Aclosed%20is%3Aunmerged)
 
 **13 merged PRs** across **10 repositories** owned by other people or organizations.
 
-### Open pull requests (26)
+### Open pull requests (31)
 
 | Repository | Pull request | Updated (UTC) |
 | :--- | :--- | :--- |
+| <sub>google</sub><br>[duet](https://github.com/google/duet) | [#120 · Prevent lost AsyncCollector producer wakeups](https://github.com/google/duet/pull/120) | 2026-12-25 |
+| <sub>dropbox</sub><br>[rust-brotli-decompressor](https://github.com/dropbox/rust-brotli-decompressor) | [#109 · Document default Large Window Brotli support in Rust decoders](https://github.com/dropbox/rust-brotli-decompressor/pull/109) | 2026-12-25 |
+| <sub>google</sub><br>[gin-config](https://github.com/google/gin-config) | [#238 · Preserve adjacent string token boundaries when parsing empty literals](https://github.com/google/gin-config/pull/238) | 2026-12-25 |
+| <sub>google</sub><br>[pyglove](https://github.com/google/pyglove) | [#472 · Include requirements&#46;txt in source distributions](https://github.com/google/pyglove/pull/472) | 2026-12-25 |
+| <sub>google</sub><br>[langfun](https://github.com/google/langfun) | [#810 · Honor a zero conversation history limit](https://github.com/google/langfun/pull/810) | 2026-12-25 |
 | <sub>openai</sub><br>[openai-knowledge-retrieval](https://github.com/openai/openai-knowledge-retrieval) | [#14 · fix&#58; reject empty answers in heuristic correctness scoring](https://github.com/openai/openai-knowledge-retrieval/pull/14) | 2026-12-25 |
 | <sub>linkedin</sub><br>[Burrow](https://github.com/linkedin/Burrow) | [#887 · Fix multibyte Kafka compact string lengths](https://github.com/linkedin/Burrow/pull/887) | 2026-12-25 |
 | <sub>microsoft</sub><br>[FLAML](https://github.com/microsoft/FLAML) | [#1740 · fix&#40;time&#95;series&#41;&#58; preserve daily forecast wall time across DST](https://github.com/microsoft/FLAML/pull/1740) | 2026-12-24 |
