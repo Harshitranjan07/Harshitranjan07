@@ -16,18 +16,20 @@ Two of my favorite merged contributions fixed small details that users notice. I
 <!-- PR-DASHBOARD:START -->
 <table width="100%">
 <tr><th colspan="2" align="left">Pull request activity</th></tr>
-<tr><td align="center" width="420"><h2>65</h2><strong>All public PRs</strong></td><td align="center" width="420"><h2>24</h2><strong>Merged</strong></td></tr>
-<tr><td align="center" width="420"><h2>24</h2><strong>Open</strong></td><td align="center" width="420"><h2>17</h2><strong>Closed unmerged</strong></td></tr>
+<tr><td align="center" width="420"><h2>67</h2><strong>All public PRs</strong></td><td align="center" width="420"><h2>24</h2><strong>Merged</strong></td></tr>
+<tr><td align="center" width="420"><h2>26</h2><strong>Open</strong></td><td align="center" width="420"><h2>17</h2><strong>Closed unmerged</strong></td></tr>
 </table>
 
 [All public PRs](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Apublic%20author%3AHarshitranjan07) · [Merged](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Apublic%20author%3AHarshitranjan07%20is%3Amerged) · [Open](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Apublic%20author%3AHarshitranjan07%20is%3Aopen) · [Closed unmerged](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Apublic%20author%3AHarshitranjan07%20is%3Aclosed%20is%3Aunmerged)
 
 **13 merged PRs** across **10 repositories** owned by other people or organizations.
 
-### Open pull requests (24)
+### Open pull requests (26)
 
 | Repository | Pull request | Updated (UTC) |
 | :--- | :--- | :--- |
+| <sub>openai</sub><br>[openai-knowledge-retrieval](https://github.com/openai/openai-knowledge-retrieval) | [#14 · fix&#58; reject empty answers in heuristic correctness scoring](https://github.com/openai/openai-knowledge-retrieval/pull/14) | 2026-12-25 |
+| <sub>linkedin</sub><br>[Burrow](https://github.com/linkedin/Burrow) | [#887 · Fix multibyte Kafka compact string lengths](https://github.com/linkedin/Burrow/pull/887) | 2026-12-25 |
 | <sub>microsoft</sub><br>[FLAML](https://github.com/microsoft/FLAML) | [#1740 · fix&#40;time&#95;series&#41;&#58; preserve daily forecast wall time across DST](https://github.com/microsoft/FLAML/pull/1740) | 2026-12-24 |
 | <sub>google</sub><br>[ml_collections](https://github.com/google/ml_collections) | [#105 · Preserve hash equality for FrozenConfigDict sets and frozensets](https://github.com/google/ml_collections/pull/105) | 2026-12-24 |
 | <sub>google</sub><br>[gin-config](https://github.com/google/gin-config) | [#237 · Restore the config lock when unlock&#95;config exits with an exception](https://github.com/google/gin-config/pull/237) | 2026-12-24 |
