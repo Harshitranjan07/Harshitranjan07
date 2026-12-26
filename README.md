@@ -28,6 +28,8 @@ Two of my favorite merged contributions fixed small details that users notice. I
 
 | Repository | Pull request | Updated (UTC) |
 | :--- | :--- | :--- |
+| <sub>microsoft</sub><br>[kiota-python](https://github.com/microsoft/kiota-python) | [#982 · fix&#40;abstractions&#41;&#58; reject durations with an empty time section](https://github.com/microsoft/kiota-python/pull/982) | 2026-12-26 |
+| <sub>google</sub><br>[textfsm](https://github.com/google/textfsm) | [#178 · Fix missing right&#45;hand join keys before mutating TextTable](https://github.com/google/textfsm/pull/178) | 2026-12-26 |
 | <sub>google</sub><br>[duet](https://github.com/google/duet) | [#120 · Prevent lost AsyncCollector producer wakeups](https://github.com/google/duet/pull/120) | 2026-12-25 |
 | <sub>dropbox</sub><br>[rust-brotli-decompressor](https://github.com/dropbox/rust-brotli-decompressor) | [#109 · Document default Large Window Brotli support in Rust decoders](https://github.com/dropbox/rust-brotli-decompressor/pull/109) | 2026-12-25 |
 | <sub>google</sub><br>[gin-config](https://github.com/google/gin-config) | [#238 · Preserve adjacent string token boundaries when parsing empty literals](https://github.com/google/gin-config/pull/238) | 2026-12-25 |
@@ -38,8 +40,6 @@ Two of my favorite merged contributions fixed small details that users notice. I
 | <sub>microsoft</sub><br>[FLAML](https://github.com/microsoft/FLAML) | [#1740 · fix&#40;time&#95;series&#41;&#58; preserve daily forecast wall time across DST](https://github.com/microsoft/FLAML/pull/1740) | 2026-12-24 |
 | <sub>google</sub><br>[ml_collections](https://github.com/google/ml_collections) | [#105 · Preserve hash equality for FrozenConfigDict sets and frozensets](https://github.com/google/ml_collections/pull/105) | 2026-12-24 |
 | <sub>google</sub><br>[gin-config](https://github.com/google/gin-config) | [#237 · Restore the config lock when unlock&#95;config exits with an exception](https://github.com/google/gin-config/pull/237) | 2026-12-24 |
-| <sub>microsoft</sub><br>[kiota-python](https://github.com/microsoft/kiota-python) | [#982 · fix&#40;abstractions&#41;&#58; reject durations with an empty time section](https://github.com/microsoft/kiota-python/pull/982) | 2026-12-24 |
-| <sub>google</sub><br>[textfsm](https://github.com/google/textfsm) | [#178 · Fix missing right&#45;hand join keys before mutating TextTable](https://github.com/google/textfsm/pull/178) | 2026-12-24 |
 | <sub>microsoft</sub><br>[kiota-python](https://github.com/microsoft/kiota-python) | [#979 · fix&#40;form&#41;&#58; use the object writer for serialization start hooks](https://github.com/microsoft/kiota-python/pull/979) | 2026-12-24 |
 | <sub>elastic</sub><br>[ecs](https://github.com/elastic/ecs) | [#2744 · Document reusable&#46;order for chained field set reuse](https://github.com/elastic/ecs/pull/2744) | 2026-12-23 |
 | <sub>microsoft</sub><br>[TypeScript-TmLanguage](https://github.com/microsoft/TypeScript-TmLanguage) | [#1088 · Fix generic constructor expression highlighting without arguments](https://github.com/microsoft/TypeScript-TmLanguage/pull/1088) | 2026-12-23 |
