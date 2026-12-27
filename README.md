@@ -16,18 +16,21 @@ Two of my favorite merged contributions fixed small details that users notice. I
 <!-- PR-DASHBOARD:START -->
 <table width="100%">
 <tr><th colspan="2" align="left">Pull request activity</th></tr>
-<tr><td align="center" width="420"><h2>72</h2><strong>All public PRs</strong></td><td align="center" width="420"><h2>24</h2><strong>Merged</strong></td></tr>
-<tr><td align="center" width="420"><h2>31</h2><strong>Open</strong></td><td align="center" width="420"><h2>17</h2><strong>Closed unmerged</strong></td></tr>
+<tr><td align="center" width="420"><h2>75</h2><strong>All public PRs</strong></td><td align="center" width="420"><h2>24</h2><strong>Merged</strong></td></tr>
+<tr><td align="center" width="420"><h2>34</h2><strong>Open</strong></td><td align="center" width="420"><h2>17</h2><strong>Closed unmerged</strong></td></tr>
 </table>
 
 [All public PRs](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Apublic%20author%3AHarshitranjan07) · [Merged](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Apublic%20author%3AHarshitranjan07%20is%3Amerged) · [Open](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Apublic%20author%3AHarshitranjan07%20is%3Aopen) · [Closed unmerged](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Apublic%20author%3AHarshitranjan07%20is%3Aclosed%20is%3Aunmerged)
 
 **13 merged PRs** across **10 repositories** owned by other people or organizations.
 
-### Open pull requests (31)
+### Open pull requests (34)
 
 | Repository | Pull request | Updated (UTC) |
 | :--- | :--- | :--- |
+| <sub>adobe</sub><br>[helix-mediahandler](https://github.com/adobe/helix-mediahandler) | [#483 · &#35;482 fix&#58; encode Unicode source metadata before storage upload](https://github.com/adobe/helix-mediahandler/pull/483) | 2026-12-27 |
+| <sub>redis</sub><br>[rueidis](https://github.com/redis/rueidis) | [#1115 · fix&#40;rueidislock&#41;&#58; cancel holder at last confirmed expiry](https://github.com/redis/rueidis/pull/1115) | 2026-12-27 |
+| <sub>google</sub><br>[metrax](https://github.com/google/metrax) | [#180 · Align singleton dimensions for elementwise metrics](https://github.com/google/metrax/pull/180) | 2026-12-27 |
 | <sub>microsoft</sub><br>[kiota-python](https://github.com/microsoft/kiota-python) | [#982 · fix&#40;abstractions&#41;&#58; reject durations with an empty time section](https://github.com/microsoft/kiota-python/pull/982) | 2026-12-26 |
 | <sub>google</sub><br>[textfsm](https://github.com/google/textfsm) | [#178 · Fix missing right&#45;hand join keys before mutating TextTable](https://github.com/google/textfsm/pull/178) | 2026-12-26 |
 | <sub>google</sub><br>[duet](https://github.com/google/duet) | [#120 · Prevent lost AsyncCollector producer wakeups](https://github.com/google/duet/pull/120) | 2026-12-25 |
