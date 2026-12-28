@@ -16,21 +16,24 @@ Two of my favorite merged contributions fixed small details that users notice. I
 <!-- PR-DASHBOARD:START -->
 <table width="100%">
 <tr><th colspan="2" align="left">Pull request activity</th></tr>
-<tr><td align="center" width="420"><h2>76</h2><strong>All public PRs</strong></td><td align="center" width="420"><h2>24</h2><strong>Merged</strong></td></tr>
+<tr><td align="center" width="420"><h2>77</h2><strong>All public PRs</strong></td><td align="center" width="420"><h2>25</h2><strong>Merged</strong></td></tr>
 <tr><td align="center" width="420"><h2>35</h2><strong>Open</strong></td><td align="center" width="420"><h2>17</h2><strong>Closed unmerged</strong></td></tr>
 </table>
 
 [All public PRs](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Apublic%20author%3AHarshitranjan07) · [Merged](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Apublic%20author%3AHarshitranjan07%20is%3Amerged) · [Open](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Apublic%20author%3AHarshitranjan07%20is%3Aopen) · [Closed unmerged](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Apublic%20author%3AHarshitranjan07%20is%3Aclosed%20is%3Aunmerged)
 
-**13 merged PRs** across **10 repositories** owned by other people or organizations.
+**14 merged PRs** across **11 repositories** owned by other people or organizations.
 
 ### Open pull requests (35)
 
 | Repository | Pull request | Updated (UTC) |
 | :--- | :--- | :--- |
-| <sub>redis</sub><br>[rueidis](https://github.com/redis/rueidis) | [#1116 · fix&#58; do not replay unconfirmed writes on connection expiry](https://github.com/redis/rueidis/pull/1116) | 2026-12-27 |
+| <sub>openai</sub><br>[openai-knowledge-retrieval](https://github.com/openai/openai-knowledge-retrieval) | [#14 · fix&#58; reject empty answers in heuristic correctness scoring](https://github.com/openai/openai-knowledge-retrieval/pull/14) | 2026-12-28 |
+| <sub>microsoft</sub><br>[kiota-python](https://github.com/microsoft/kiota-python) | [#979 · fix&#40;form&#41;&#58; use the object writer for serialization start hooks](https://github.com/microsoft/kiota-python/pull/979) | 2026-12-28 |
+| <sub>microsoft</sub><br>[FLAML](https://github.com/microsoft/FLAML) | [#1740 · fix&#40;time&#95;series&#41;&#58; preserve daily forecast wall time across DST](https://github.com/microsoft/FLAML/pull/1740) | 2026-12-28 |
+| <sub>adobe</sub><br>[helix-mediahandler](https://github.com/adobe/helix-mediahandler) | [#483 · &#35;482 fix&#58; encode Unicode source metadata before storage upload](https://github.com/adobe/helix-mediahandler/pull/483) | 2026-12-28 |
+| <sub>redis</sub><br>[rueidis](https://github.com/redis/rueidis) | [#1116 · fix&#58; do not replay unconfirmed writes on connection expiry](https://github.com/redis/rueidis/pull/1116) | 2026-12-28 |
 | <sub>redis</sub><br>[rueidis](https://github.com/redis/rueidis) | [#1115 · fix&#40;rueidislock&#41;&#58; cancel holder at last confirmed expiry](https://github.com/redis/rueidis/pull/1115) | 2026-12-27 |
-| <sub>adobe</sub><br>[helix-mediahandler](https://github.com/adobe/helix-mediahandler) | [#483 · &#35;482 fix&#58; encode Unicode source metadata before storage upload](https://github.com/adobe/helix-mediahandler/pull/483) | 2026-12-27 |
 | <sub>google</sub><br>[metrax](https://github.com/google/metrax) | [#180 · Align singleton dimensions for elementwise metrics](https://github.com/google/metrax/pull/180) | 2026-12-27 |
 | <sub>microsoft</sub><br>[kiota-python](https://github.com/microsoft/kiota-python) | [#982 · fix&#40;abstractions&#41;&#58; reject durations with an empty time section](https://github.com/microsoft/kiota-python/pull/982) | 2026-12-26 |
 | <sub>google</sub><br>[textfsm](https://github.com/google/textfsm) | [#178 · Fix missing right&#45;hand join keys before mutating TextTable](https://github.com/google/textfsm/pull/178) | 2026-12-26 |
@@ -39,12 +42,9 @@ Two of my favorite merged contributions fixed small details that users notice. I
 | <sub>google</sub><br>[gin-config](https://github.com/google/gin-config) | [#238 · Preserve adjacent string token boundaries when parsing empty literals](https://github.com/google/gin-config/pull/238) | 2026-12-25 |
 | <sub>google</sub><br>[pyglove](https://github.com/google/pyglove) | [#472 · Include requirements&#46;txt in source distributions](https://github.com/google/pyglove/pull/472) | 2026-12-25 |
 | <sub>google</sub><br>[langfun](https://github.com/google/langfun) | [#810 · Honor a zero conversation history limit](https://github.com/google/langfun/pull/810) | 2026-12-25 |
-| <sub>openai</sub><br>[openai-knowledge-retrieval](https://github.com/openai/openai-knowledge-retrieval) | [#14 · fix&#58; reject empty answers in heuristic correctness scoring](https://github.com/openai/openai-knowledge-retrieval/pull/14) | 2026-12-25 |
 | <sub>linkedin</sub><br>[Burrow](https://github.com/linkedin/Burrow) | [#887 · Fix multibyte Kafka compact string lengths](https://github.com/linkedin/Burrow/pull/887) | 2026-12-25 |
-| <sub>microsoft</sub><br>[FLAML](https://github.com/microsoft/FLAML) | [#1740 · fix&#40;time&#95;series&#41;&#58; preserve daily forecast wall time across DST](https://github.com/microsoft/FLAML/pull/1740) | 2026-12-24 |
 | <sub>google</sub><br>[ml_collections](https://github.com/google/ml_collections) | [#105 · Preserve hash equality for FrozenConfigDict sets and frozensets](https://github.com/google/ml_collections/pull/105) | 2026-12-24 |
 | <sub>google</sub><br>[gin-config](https://github.com/google/gin-config) | [#237 · Restore the config lock when unlock&#95;config exits with an exception](https://github.com/google/gin-config/pull/237) | 2026-12-24 |
-| <sub>microsoft</sub><br>[kiota-python](https://github.com/microsoft/kiota-python) | [#979 · fix&#40;form&#41;&#58; use the object writer for serialization start hooks](https://github.com/microsoft/kiota-python/pull/979) | 2026-12-24 |
 | <sub>elastic</sub><br>[ecs](https://github.com/elastic/ecs) | [#2744 · Document reusable&#46;order for chained field set reuse](https://github.com/elastic/ecs/pull/2744) | 2026-12-23 |
 | <sub>microsoft</sub><br>[TypeScript-TmLanguage](https://github.com/microsoft/TypeScript-TmLanguage) | [#1088 · Fix generic constructor expression highlighting without arguments](https://github.com/microsoft/TypeScript-TmLanguage/pull/1088) | 2026-12-23 |
 | <sub>elastic</sub><br>[ecs](https://github.com/elastic/ecs) | [#2743 · Avoid duplicate self&#45;nesting entries in generated field reference docs](https://github.com/elastic/ecs/pull/2743) | 2026-12-23 |
@@ -65,10 +65,11 @@ Two of my favorite merged contributions fixed small details that users notice. I
 | <sub>meshery</sub><br>[meshery](https://github.com/meshery/meshery) | [#24400 · &#91;Models&#93; Add VaultAuth reference relationships to Vault Secrets model](https://github.com/meshery/meshery/pull/24400) | 2026-12-09 |
 
 <details>
-<summary><strong>Merged (24)</strong></summary>
+<summary><strong>Merged (25)</strong></summary>
 
 | Repository | Pull request | Updated (UTC) |
 | :--- | :--- | :--- |
+| <sub>google</sub><br>[recaptcha](https://github.com/google/recaptcha) | [#680 · fix&#58; exclude test classes from standalone autoloading](https://github.com/google/recaptcha/pull/680) | 2026-12-28 |
 | <sub>microsoft</sub><br>[openaivec](https://github.com/microsoft/openaivec) | [#326 · Preserve DuckDB structured numeric and UUID results](https://github.com/microsoft/openaivec/pull/326) | 2026-12-24 |
 | <sub>microsoft</sub><br>[openaivec](https://github.com/microsoft/openaivec) | [#325 · Fix release asset verification outside a Git checkout](https://github.com/microsoft/openaivec/pull/325) | 2026-12-24 |
 | <sub>elastic</sub><br>[ecs](https://github.com/elastic/ecs) | [#2735 · Preserve the Elasticsearch doc&#95;values default](https://github.com/elastic/ecs/pull/2735) | 2026-12-17 |
