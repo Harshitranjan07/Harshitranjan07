@@ -28,9 +28,9 @@ Two of my favorite merged contributions fixed small details that users notice. I
 
 | Repository | Pull request | Updated (UTC) |
 | :--- | :--- | :--- |
+| <sub>microsoft</sub><br>[FLAML](https://github.com/microsoft/FLAML) | [#1740 · fix&#40;time&#95;series&#41;&#58; preserve daily forecast wall time across DST](https://github.com/microsoft/FLAML/pull/1740) | 2026-12-29 |
 | <sub>openai</sub><br>[openai-knowledge-retrieval](https://github.com/openai/openai-knowledge-retrieval) | [#14 · fix&#58; reject empty answers in heuristic correctness scoring](https://github.com/openai/openai-knowledge-retrieval/pull/14) | 2026-12-28 |
 | <sub>microsoft</sub><br>[kiota-python](https://github.com/microsoft/kiota-python) | [#979 · fix&#40;form&#41;&#58; use the object writer for serialization start hooks](https://github.com/microsoft/kiota-python/pull/979) | 2026-12-28 |
-| <sub>microsoft</sub><br>[FLAML](https://github.com/microsoft/FLAML) | [#1740 · fix&#40;time&#95;series&#41;&#58; preserve daily forecast wall time across DST](https://github.com/microsoft/FLAML/pull/1740) | 2026-12-28 |
 | <sub>adobe</sub><br>[helix-mediahandler](https://github.com/adobe/helix-mediahandler) | [#483 · &#35;482 fix&#58; encode Unicode source metadata before storage upload](https://github.com/adobe/helix-mediahandler/pull/483) | 2026-12-28 |
 | <sub>redis</sub><br>[rueidis](https://github.com/redis/rueidis) | [#1116 · fix&#58; do not replay unconfirmed writes on connection expiry](https://github.com/redis/rueidis/pull/1116) | 2026-12-28 |
 | <sub>redis</sub><br>[rueidis](https://github.com/redis/rueidis) | [#1115 · fix&#40;rueidislock&#41;&#58; cancel holder at last confirmed expiry](https://github.com/redis/rueidis/pull/1115) | 2026-12-27 |
