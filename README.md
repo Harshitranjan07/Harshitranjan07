@@ -16,19 +16,21 @@ Two of my favorite merged contributions fixed small details that users notice. I
 <!-- PR-DASHBOARD:START -->
 <table width="100%">
 <tr><th colspan="2" align="left">Pull request activity</th></tr>
-<tr><td align="center" width="420"><h2>77</h2><strong>All public PRs</strong></td><td align="center" width="420"><h2>25</h2><strong>Merged</strong></td></tr>
-<tr><td align="center" width="420"><h2>35</h2><strong>Open</strong></td><td align="center" width="420"><h2>17</h2><strong>Closed unmerged</strong></td></tr>
+<tr><td align="center" width="420"><h2>79</h2><strong>All public PRs</strong></td><td align="center" width="420"><h2>25</h2><strong>Merged</strong></td></tr>
+<tr><td align="center" width="420"><h2>37</h2><strong>Open</strong></td><td align="center" width="420"><h2>17</h2><strong>Closed unmerged</strong></td></tr>
 </table>
 
 [All public PRs](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Apublic%20author%3AHarshitranjan07) · [Merged](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Apublic%20author%3AHarshitranjan07%20is%3Amerged) · [Open](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Apublic%20author%3AHarshitranjan07%20is%3Aopen) · [Closed unmerged](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Apublic%20author%3AHarshitranjan07%20is%3Aclosed%20is%3Aunmerged)
 
 **14 merged PRs** across **11 repositories** owned by other people or organizations.
 
-### Open pull requests (35)
+### Open pull requests (37)
 
 | Repository | Pull request | Updated (UTC) |
 | :--- | :--- | :--- |
 | <sub>microsoft</sub><br>[FLAML](https://github.com/microsoft/FLAML) | [#1740 · fix&#40;time&#95;series&#41;&#58; preserve daily forecast wall time across DST](https://github.com/microsoft/FLAML/pull/1740) | 2026-12-29 |
+| <sub>redis</sub><br>[redis-rb](https://github.com/redis/redis-rb) | [#1454 · Accept array source keys in Redis&#58;&#58;Distributed&#35;pfmerge](https://github.com/redis/redis-rb/pull/1454) | 2026-12-29 |
+| <sub>dropbox</sub><br>[rust-brotli](https://github.com/dropbox/rust-brotli) | [#311 · Preserve the mantissa for large speed values](https://github.com/dropbox/rust-brotli/pull/311) | 2026-12-29 |
 | <sub>openai</sub><br>[openai-knowledge-retrieval](https://github.com/openai/openai-knowledge-retrieval) | [#14 · fix&#58; reject empty answers in heuristic correctness scoring](https://github.com/openai/openai-knowledge-retrieval/pull/14) | 2026-12-28 |
 | <sub>microsoft</sub><br>[kiota-python](https://github.com/microsoft/kiota-python) | [#979 · fix&#40;form&#41;&#58; use the object writer for serialization start hooks](https://github.com/microsoft/kiota-python/pull/979) | 2026-12-28 |
 | <sub>adobe</sub><br>[helix-mediahandler](https://github.com/adobe/helix-mediahandler) | [#483 · &#35;482 fix&#58; encode Unicode source metadata before storage upload](https://github.com/adobe/helix-mediahandler/pull/483) | 2026-12-28 |
