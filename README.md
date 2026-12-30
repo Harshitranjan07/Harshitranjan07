@@ -16,19 +16,19 @@ Two of my favorite merged contributions fixed small details that users notice. I
 <!-- PR-DASHBOARD:START -->
 <table width="100%">
 <tr><th colspan="2" align="left">Pull request activity</th></tr>
-<tr><td align="center" width="420"><h2>79</h2><strong>All public PRs</strong></td><td align="center" width="420"><h2>25</h2><strong>Merged</strong></td></tr>
-<tr><td align="center" width="420"><h2>37</h2><strong>Open</strong></td><td align="center" width="420"><h2>17</h2><strong>Closed unmerged</strong></td></tr>
+<tr><td align="center" width="420"><h2>79</h2><strong>All public PRs</strong></td><td align="center" width="420"><h2>26</h2><strong>Merged</strong></td></tr>
+<tr><td align="center" width="420"><h2>35</h2><strong>Open</strong></td><td align="center" width="420"><h2>18</h2><strong>Closed unmerged</strong></td></tr>
 </table>
 
 [All public PRs](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Apublic%20author%3AHarshitranjan07) · [Merged](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Apublic%20author%3AHarshitranjan07%20is%3Amerged) · [Open](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Apublic%20author%3AHarshitranjan07%20is%3Aopen) · [Closed unmerged](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Apublic%20author%3AHarshitranjan07%20is%3Aclosed%20is%3Aunmerged)
 
-**14 merged PRs** across **11 repositories** owned by other people or organizations.
+**15 merged PRs** across **12 repositories** owned by other people or organizations.
 
-### Open pull requests (37)
+### Open pull requests (35)
 
 | Repository | Pull request | Updated (UTC) |
 | :--- | :--- | :--- |
-| <sub>microsoft</sub><br>[FLAML](https://github.com/microsoft/FLAML) | [#1740 · fix&#40;time&#95;series&#41;&#58; preserve daily forecast wall time across DST](https://github.com/microsoft/FLAML/pull/1740) | 2026-12-29 |
+| <sub>microsoft</sub><br>[vscode-markdown-tm-grammar](https://github.com/microsoft/vscode-markdown-tm-grammar) | [#213 · Fix inconsistent footnote definition scopes](https://github.com/microsoft/vscode-markdown-tm-grammar/pull/213) | 2026-12-30 |
 | <sub>redis</sub><br>[redis-rb](https://github.com/redis/redis-rb) | [#1454 · Accept array source keys in Redis&#58;&#58;Distributed&#35;pfmerge](https://github.com/redis/redis-rb/pull/1454) | 2026-12-29 |
 | <sub>dropbox</sub><br>[rust-brotli](https://github.com/dropbox/rust-brotli) | [#311 · Preserve the mantissa for large speed values](https://github.com/dropbox/rust-brotli/pull/311) | 2026-12-29 |
 | <sub>openai</sub><br>[openai-knowledge-retrieval](https://github.com/openai/openai-knowledge-retrieval) | [#14 · fix&#58; reject empty answers in heuristic correctness scoring](https://github.com/openai/openai-knowledge-retrieval/pull/14) | 2026-12-28 |
@@ -50,9 +50,7 @@ Two of my favorite merged contributions fixed small details that users notice. I
 | <sub>elastic</sub><br>[ecs](https://github.com/elastic/ecs) | [#2744 · Document reusable&#46;order for chained field set reuse](https://github.com/elastic/ecs/pull/2744) | 2026-12-23 |
 | <sub>microsoft</sub><br>[TypeScript-TmLanguage](https://github.com/microsoft/TypeScript-TmLanguage) | [#1088 · Fix generic constructor expression highlighting without arguments](https://github.com/microsoft/TypeScript-TmLanguage/pull/1088) | 2026-12-23 |
 | <sub>elastic</sub><br>[ecs](https://github.com/elastic/ecs) | [#2743 · Avoid duplicate self&#45;nesting entries in generated field reference docs](https://github.com/elastic/ecs/pull/2743) | 2026-12-23 |
-| <sub>microsoft</sub><br>[vscode-markdown-tm-grammar](https://github.com/microsoft/vscode-markdown-tm-grammar) | [#213 · Fix inconsistent footnote definition scopes](https://github.com/microsoft/vscode-markdown-tm-grammar/pull/213) | 2026-12-23 |
 | <sub>elastic</sub><br>[ecs](https://github.com/elastic/ecs) | [#2742 · Clarify recommended hash value formatting](https://github.com/elastic/ecs/pull/2742) | 2026-12-23 |
-| <sub>mateopinto56-go</sub><br>[opencode-session-tools](https://github.com/mateopinto56-go/opencode-session-tools) | [#10 · Validate SESSION&#95;CAP after parsing CLI arguments](https://github.com/mateopinto56-go/opencode-session-tools/pull/10) | 2026-12-22 |
 | <sub>hashicorp</sub><br>[terraform-provider-random](https://github.com/hashicorp/terraform-provider-random) | [#837 · docs&#58; clarify random password and string character pools](https://github.com/hashicorp/terraform-provider-random/pull/837) | 2026-12-22 |
 | <sub>microsoft</sub><br>[vscode-common-python-lsp](https://github.com/microsoft/vscode-common-python-lsp) | [#172 · Preserve the parent environment for path&#45;mode tools](https://github.com/microsoft/vscode-common-python-lsp/pull/172) | 2026-12-20 |
 | <sub>microsoft</sub><br>[vscode-common-python-lsp](https://github.com/microsoft/vscode-common-python-lsp) | [#171 · Respect Python&#39;s interpreter selection setting](https://github.com/microsoft/vscode-common-python-lsp/pull/171) | 2026-12-20 |
@@ -67,10 +65,11 @@ Two of my favorite merged contributions fixed small details that users notice. I
 | <sub>meshery</sub><br>[meshery](https://github.com/meshery/meshery) | [#24400 · &#91;Models&#93; Add VaultAuth reference relationships to Vault Secrets model](https://github.com/meshery/meshery/pull/24400) | 2026-12-09 |
 
 <details>
-<summary><strong>Merged (25)</strong></summary>
+<summary><strong>Merged (26)</strong></summary>
 
 | Repository | Pull request | Updated (UTC) |
 | :--- | :--- | :--- |
+| <sub>microsoft</sub><br>[FLAML](https://github.com/microsoft/FLAML) | [#1740 · fix&#40;time&#95;series&#41;&#58; preserve daily forecast wall time across DST](https://github.com/microsoft/FLAML/pull/1740) | 2026-12-29 |
 | <sub>google</sub><br>[recaptcha](https://github.com/google/recaptcha) | [#680 · fix&#58; exclude test classes from standalone autoloading](https://github.com/google/recaptcha/pull/680) | 2026-12-28 |
 | <sub>microsoft</sub><br>[openaivec](https://github.com/microsoft/openaivec) | [#326 · Preserve DuckDB structured numeric and UUID results](https://github.com/microsoft/openaivec/pull/326) | 2026-12-24 |
 | <sub>microsoft</sub><br>[openaivec](https://github.com/microsoft/openaivec) | [#325 · Fix release asset verification outside a Git checkout](https://github.com/microsoft/openaivec/pull/325) | 2026-12-24 |
@@ -100,10 +99,11 @@ Two of my favorite merged contributions fixed small details that users notice. I
 </details>
 
 <details>
-<summary><strong>Closed without merging (17)</strong></summary>
+<summary><strong>Closed without merging (18)</strong></summary>
 
 | Repository | Pull request | Updated (UTC) |
 | :--- | :--- | :--- |
+| <sub>mateopinto56-go</sub><br>[opencode-session-tools](https://github.com/mateopinto56-go/opencode-session-tools) | [#10 · Validate SESSION&#95;CAP after parsing CLI arguments](https://github.com/mateopinto56-go/opencode-session-tools/pull/10) | 2026-12-29 |
 | <sub>vikas0799</sub><br>[staynest](https://github.com/vikas0799/staynest) | [#213 · &#91;Roll 37 &#93;fix&#40;37&#41;&#58; validate listing form fields](https://github.com/vikas0799/staynest/pull/213) | 2026-12-17 |
 | <sub>vikas0799</sub><br>[staynest](https://github.com/vikas0799/staynest) | [#284 · &#40;Roll No&#58; 37&#41; feat&#40;listings&#41;&#58; add image gallery](https://github.com/vikas0799/staynest/pull/284) | 2026-12-17 |
 | <sub>vikas0799</sub><br>[staynest](https://github.com/vikas0799/staynest) | [#281 · &#40;Roll No&#58; 37&#41; feat&#40;ui&#41;&#58; add listing skeleton cards](https://github.com/vikas0799/staynest/pull/281) | 2026-12-17 |
