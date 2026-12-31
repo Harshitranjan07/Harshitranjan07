@@ -16,18 +16,20 @@ Two of my favorite merged contributions fixed small details that users notice. I
 <!-- PR-DASHBOARD:START -->
 <table width="100%">
 <tr><th colspan="2" align="left">Pull request activity</th></tr>
-<tr><td align="center" width="420"><h2>80</h2><strong>All public PRs</strong></td><td align="center" width="420"><h2>27</h2><strong>Merged</strong></td></tr>
-<tr><td align="center" width="420"><h2>34</h2><strong>Open</strong></td><td align="center" width="420"><h2>19</h2><strong>Closed unmerged</strong></td></tr>
+<tr><td align="center" width="420"><h2>81</h2><strong>All public PRs</strong></td><td align="center" width="420"><h2>27</h2><strong>Merged</strong></td></tr>
+<tr><td align="center" width="420"><h2>35</h2><strong>Open</strong></td><td align="center" width="420"><h2>19</h2><strong>Closed unmerged</strong></td></tr>
 </table>
 
 [All public PRs](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Apublic%20author%3AHarshitranjan07) · [Merged](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Apublic%20author%3AHarshitranjan07%20is%3Amerged) · [Open](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Apublic%20author%3AHarshitranjan07%20is%3Aopen) · [Closed unmerged](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Apublic%20author%3AHarshitranjan07%20is%3Aclosed%20is%3Aunmerged)
 
 **16 merged PRs** across **12 repositories** owned by other people or organizations.
 
-### Open pull requests (34)
+### Open pull requests (35)
 
 | Repository | Pull request | Updated (UTC) |
 | :--- | :--- | :--- |
+| <sub>google</sub><br>[duet](https://github.com/google/duet) | [#123 · Add type annotations to tests](https://github.com/google/duet/pull/123) | 2026-12-31 |
+| <sub>microsoft</sub><br>[vscode](https://github.com/microsoft/vscode) | [#353004 · Use the Monaco overflow container for Find widget tooltips](https://github.com/microsoft/vscode/pull/353004) | 2026-12-31 |
 | <sub>redis</sub><br>[redis-rb](https://github.com/redis/redis-rb) | [#1454 · Accept array source keys in Redis&#58;&#58;Distributed&#35;pfmerge](https://github.com/redis/redis-rb/pull/1454) | 2026-12-30 |
 | <sub>dropbox</sub><br>[rust-brotli](https://github.com/dropbox/rust-brotli) | [#311 · Preserve the mantissa for large speed values](https://github.com/dropbox/rust-brotli/pull/311) | 2026-12-29 |
 | <sub>openai</sub><br>[openai-knowledge-retrieval](https://github.com/openai/openai-knowledge-retrieval) | [#14 · fix&#58; reject empty answers in heuristic correctness scoring](https://github.com/openai/openai-knowledge-retrieval/pull/14) | 2026-12-28 |
@@ -60,7 +62,6 @@ Two of my favorite merged contributions fixed small details that users notice. I
 | <sub>carbon-design-system</sub><br>[carbon-components-angular](https://github.com/carbon-design-system/carbon-components-angular) | [#3664 · fix&#40;header&#41;&#58; avoid invalid accessible labels](https://github.com/carbon-design-system/carbon-components-angular/pull/3664) | 2026-12-14 |
 | <sub>google</sub><br>[googletest](https://github.com/google/googletest) | [#5209 · Keep ordinary forward slashes readable in JSON reports](https://github.com/google/googletest/pull/5209) | 2026-12-11 |
 | <sub>microsoft</sub><br>[lsprotocol](https://github.com/microsoft/lsprotocol) | [#472 · Expose Rust LSP method names through Display](https://github.com/microsoft/lsprotocol/pull/472) | 2026-12-11 |
-| <sub>microsoft</sub><br>[vscode](https://github.com/microsoft/vscode) | [#353004 · Use the Monaco overflow container for Find widget tooltips](https://github.com/microsoft/vscode/pull/353004) | 2026-12-10 |
 | <sub>meshery</sub><br>[meshery](https://github.com/meshery/meshery) | [#24400 · &#91;Models&#93; Add VaultAuth reference relationships to Vault Secrets model](https://github.com/meshery/meshery/pull/24400) | 2026-12-09 |
 
 <details>
