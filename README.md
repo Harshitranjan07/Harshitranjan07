@@ -16,19 +16,18 @@ Two of my favorite merged contributions fixed small details that users notice. I
 <!-- PR-DASHBOARD:START -->
 <table width="100%">
 <tr><th colspan="2" align="left">Pull request activity</th></tr>
-<tr><td align="center" width="420"><h2>80</h2><strong>All public PRs</strong></td><td align="center" width="420"><h2>26</h2><strong>Merged</strong></td></tr>
-<tr><td align="center" width="420"><h2>35</h2><strong>Open</strong></td><td align="center" width="420"><h2>19</h2><strong>Closed unmerged</strong></td></tr>
+<tr><td align="center" width="420"><h2>80</h2><strong>All public PRs</strong></td><td align="center" width="420"><h2>27</h2><strong>Merged</strong></td></tr>
+<tr><td align="center" width="420"><h2>34</h2><strong>Open</strong></td><td align="center" width="420"><h2>19</h2><strong>Closed unmerged</strong></td></tr>
 </table>
 
 [All public PRs](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Apublic%20author%3AHarshitranjan07) · [Merged](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Apublic%20author%3AHarshitranjan07%20is%3Amerged) · [Open](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Apublic%20author%3AHarshitranjan07%20is%3Aopen) · [Closed unmerged](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Apublic%20author%3AHarshitranjan07%20is%3Aclosed%20is%3Aunmerged)
 
-**15 merged PRs** across **12 repositories** owned by other people or organizations.
+**16 merged PRs** across **12 repositories** owned by other people or organizations.
 
-### Open pull requests (35)
+### Open pull requests (34)
 
 | Repository | Pull request | Updated (UTC) |
 | :--- | :--- | :--- |
-| <sub>microsoft</sub><br>[FLAML](https://github.com/microsoft/FLAML) | [#1819 · fix&#40;automl&#41;&#58; respect metric constraints when retraining from a log](https://github.com/microsoft/FLAML/pull/1819) | 2026-12-30 |
 | <sub>redis</sub><br>[redis-rb](https://github.com/redis/redis-rb) | [#1454 · Accept array source keys in Redis&#58;&#58;Distributed&#35;pfmerge](https://github.com/redis/redis-rb/pull/1454) | 2026-12-30 |
 | <sub>dropbox</sub><br>[rust-brotli](https://github.com/dropbox/rust-brotli) | [#311 · Preserve the mantissa for large speed values](https://github.com/dropbox/rust-brotli/pull/311) | 2026-12-29 |
 | <sub>openai</sub><br>[openai-knowledge-retrieval](https://github.com/openai/openai-knowledge-retrieval) | [#14 · fix&#58; reject empty answers in heuristic correctness scoring](https://github.com/openai/openai-knowledge-retrieval/pull/14) | 2026-12-28 |
@@ -65,10 +64,11 @@ Two of my favorite merged contributions fixed small details that users notice. I
 | <sub>meshery</sub><br>[meshery](https://github.com/meshery/meshery) | [#24400 · &#91;Models&#93; Add VaultAuth reference relationships to Vault Secrets model](https://github.com/meshery/meshery/pull/24400) | 2026-12-09 |
 
 <details>
-<summary><strong>Merged (26)</strong></summary>
+<summary><strong>Merged (27)</strong></summary>
 
 | Repository | Pull request | Updated (UTC) |
 | :--- | :--- | :--- |
+| <sub>microsoft</sub><br>[FLAML](https://github.com/microsoft/FLAML) | [#1819 · fix&#40;automl&#41;&#58; respect metric constraints when retraining from a log](https://github.com/microsoft/FLAML/pull/1819) | 2026-12-31 |
 | <sub>microsoft</sub><br>[FLAML](https://github.com/microsoft/FLAML) | [#1740 · fix&#40;time&#95;series&#41;&#58; preserve daily forecast wall time across DST](https://github.com/microsoft/FLAML/pull/1740) | 2026-12-29 |
 | <sub>google</sub><br>[recaptcha](https://github.com/google/recaptcha) | [#680 · fix&#58; exclude test classes from standalone autoloading](https://github.com/google/recaptcha/pull/680) | 2026-12-28 |
 | <sub>microsoft</sub><br>[openaivec](https://github.com/microsoft/openaivec) | [#326 · Preserve DuckDB structured numeric and UUID results](https://github.com/microsoft/openaivec/pull/326) | 2026-12-24 |
