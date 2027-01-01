@@ -16,18 +16,26 @@ Two of my favorite merged contributions fixed small details that users notice. I
 <!-- PR-DASHBOARD:START -->
 <table width="100%">
 <tr><th colspan="2" align="left">Pull request activity</th></tr>
-<tr><td align="center" width="420"><h2>81</h2><strong>All public PRs</strong></td><td align="center" width="420"><h2>27</h2><strong>Merged</strong></td></tr>
-<tr><td align="center" width="420"><h2>35</h2><strong>Open</strong></td><td align="center" width="420"><h2>19</h2><strong>Closed unmerged</strong></td></tr>
+<tr><td align="center" width="420"><h2>88</h2><strong>All public PRs</strong></td><td align="center" width="420"><h2>27</h2><strong>Merged</strong></td></tr>
+<tr><td align="center" width="420"><h2>42</h2><strong>Open</strong></td><td align="center" width="420"><h2>19</h2><strong>Closed unmerged</strong></td></tr>
 </table>
 
 [All public PRs](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Apublic%20author%3AHarshitranjan07) · [Merged](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Apublic%20author%3AHarshitranjan07%20is%3Amerged) · [Open](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Apublic%20author%3AHarshitranjan07%20is%3Aopen) · [Closed unmerged](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Apublic%20author%3AHarshitranjan07%20is%3Aclosed%20is%3Aunmerged)
 
 **16 merged PRs** across **12 repositories** owned by other people or organizations.
 
-### Open pull requests (35)
+### Open pull requests (42)
 
 | Repository | Pull request | Updated (UTC) |
 | :--- | :--- | :--- |
+| <sub>microsoft</sub><br>[sarif-vscode-extension](https://github.com/microsoft/sarif-vscode-extension) | [#714 · Prefer text coordinates for mixed SARIF regions](https://github.com/microsoft/sarif-vscode-extension/pull/714) | 2027-01-01 |
+| <sub>microsoft</sub><br>[sarif-vscode-extension](https://github.com/microsoft/sarif-vscode-extension) | [#715 · Honor requested SARIF diagnostic code action kinds](https://github.com/microsoft/sarif-vscode-extension/pull/715) | 2027-01-01 |
+| <sub>elastic</sub><br>[connectors](https://github.com/elastic/connectors) | [#5394 · fix&#40;exchange&#95;server&#41;&#58; verify EWS mailbox access during ping](https://github.com/elastic/connectors/pull/5394) | 2027-01-01 |
+| <sub>grafana</sub><br>[viz-contract](https://github.com/grafana/viz-contract) | [#246 · fix&#58; validate renderer state fixture contents](https://github.com/grafana/viz-contract/pull/246) | 2027-01-01 |
+| <sub>grafana</sub><br>[viz-contract](https://github.com/grafana/viz-contract) | [#245 · fix&#58; reject missing or unknown fixture files](https://github.com/grafana/viz-contract/pull/245) | 2027-01-01 |
+| <sub>grafana</sub><br>[tanka](https://github.com/grafana/tanka) | [#2396 · fix&#58; prefer unique trailing environment name components](https://github.com/grafana/tanka/pull/2396) | 2027-01-01 |
+| <sub>huggingface</sub><br>[relore](https://github.com/huggingface/relore) | [#129 · Route CLI guidance by the input at hand](https://github.com/huggingface/relore/pull/129) | 2027-01-01 |
+| <sub>google</sub><br>[pyglove](https://github.com/google/pyglove) | [#472 · Include requirements&#46;txt in source distributions](https://github.com/google/pyglove/pull/472) | 2027-01-01 |
 | <sub>google</sub><br>[duet](https://github.com/google/duet) | [#123 · Add type annotations to tests](https://github.com/google/duet/pull/123) | 2026-12-31 |
 | <sub>microsoft</sub><br>[vscode](https://github.com/microsoft/vscode) | [#353004 · Use the Monaco overflow container for Find widget tooltips](https://github.com/microsoft/vscode/pull/353004) | 2026-12-31 |
 | <sub>redis</sub><br>[redis-rb](https://github.com/redis/redis-rb) | [#1454 · Accept array source keys in Redis&#58;&#58;Distributed&#35;pfmerge](https://github.com/redis/redis-rb/pull/1454) | 2026-12-30 |
@@ -43,7 +51,6 @@ Two of my favorite merged contributions fixed small details that users notice. I
 | <sub>google</sub><br>[duet](https://github.com/google/duet) | [#120 · Prevent lost AsyncCollector producer wakeups](https://github.com/google/duet/pull/120) | 2026-12-25 |
 | <sub>dropbox</sub><br>[rust-brotli-decompressor](https://github.com/dropbox/rust-brotli-decompressor) | [#109 · Document default Large Window Brotli support in Rust decoders](https://github.com/dropbox/rust-brotli-decompressor/pull/109) | 2026-12-25 |
 | <sub>google</sub><br>[gin-config](https://github.com/google/gin-config) | [#238 · Preserve adjacent string token boundaries when parsing empty literals](https://github.com/google/gin-config/pull/238) | 2026-12-25 |
-| <sub>google</sub><br>[pyglove](https://github.com/google/pyglove) | [#472 · Include requirements&#46;txt in source distributions](https://github.com/google/pyglove/pull/472) | 2026-12-25 |
 | <sub>google</sub><br>[langfun](https://github.com/google/langfun) | [#810 · Honor a zero conversation history limit](https://github.com/google/langfun/pull/810) | 2026-12-25 |
 | <sub>linkedin</sub><br>[Burrow](https://github.com/linkedin/Burrow) | [#887 · Fix multibyte Kafka compact string lengths](https://github.com/linkedin/Burrow/pull/887) | 2026-12-25 |
 | <sub>google</sub><br>[ml_collections](https://github.com/google/ml_collections) | [#105 · Preserve hash equality for FrozenConfigDict sets and frozensets](https://github.com/google/ml_collections/pull/105) | 2026-12-24 |
