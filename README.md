@@ -16,20 +16,19 @@ Two of my favorite merged contributions fixed small details that users notice. I
 <!-- PR-DASHBOARD:START -->
 <table width="100%">
 <tr><th colspan="2" align="left">Pull request activity</th></tr>
-<tr><td align="center" width="420"><h2>88</h2><strong>All public PRs</strong></td><td align="center" width="420"><h2>27</h2><strong>Merged</strong></td></tr>
-<tr><td align="center" width="420"><h2>42</h2><strong>Open</strong></td><td align="center" width="420"><h2>19</h2><strong>Closed unmerged</strong></td></tr>
+<tr><td align="center" width="420"><h2>88</h2><strong>All public PRs</strong></td><td align="center" width="420"><h2>28</h2><strong>Merged</strong></td></tr>
+<tr><td align="center" width="420"><h2>41</h2><strong>Open</strong></td><td align="center" width="420"><h2>19</h2><strong>Closed unmerged</strong></td></tr>
 </table>
 
 [All public PRs](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Apublic%20author%3AHarshitranjan07) · [Merged](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Apublic%20author%3AHarshitranjan07%20is%3Amerged) · [Open](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Apublic%20author%3AHarshitranjan07%20is%3Aopen) · [Closed unmerged](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Apublic%20author%3AHarshitranjan07%20is%3Aclosed%20is%3Aunmerged)
 
-**16 merged PRs** across **12 repositories** owned by other people or organizations.
+**17 merged PRs** across **13 repositories** owned by other people or organizations.
 
-### Open pull requests (42)
+### Open pull requests (41)
 
 | Repository | Pull request | Updated (UTC) |
 | :--- | :--- | :--- |
 | <sub>microsoft</sub><br>[sarif-vscode-extension](https://github.com/microsoft/sarif-vscode-extension) | [#714 · Prefer text coordinates for mixed SARIF regions](https://github.com/microsoft/sarif-vscode-extension/pull/714) | 2027-01-01 |
-| <sub>microsoft</sub><br>[sarif-vscode-extension](https://github.com/microsoft/sarif-vscode-extension) | [#715 · Honor requested SARIF diagnostic code action kinds](https://github.com/microsoft/sarif-vscode-extension/pull/715) | 2027-01-01 |
 | <sub>elastic</sub><br>[connectors](https://github.com/elastic/connectors) | [#5394 · fix&#40;exchange&#95;server&#41;&#58; verify EWS mailbox access during ping](https://github.com/elastic/connectors/pull/5394) | 2027-01-01 |
 | <sub>grafana</sub><br>[viz-contract](https://github.com/grafana/viz-contract) | [#246 · fix&#58; validate renderer state fixture contents](https://github.com/grafana/viz-contract/pull/246) | 2027-01-01 |
 | <sub>grafana</sub><br>[viz-contract](https://github.com/grafana/viz-contract) | [#245 · fix&#58; reject missing or unknown fixture files](https://github.com/grafana/viz-contract/pull/245) | 2027-01-01 |
@@ -72,10 +71,11 @@ Two of my favorite merged contributions fixed small details that users notice. I
 | <sub>meshery</sub><br>[meshery](https://github.com/meshery/meshery) | [#24400 · &#91;Models&#93; Add VaultAuth reference relationships to Vault Secrets model](https://github.com/meshery/meshery/pull/24400) | 2026-12-09 |
 
 <details>
-<summary><strong>Merged (27)</strong></summary>
+<summary><strong>Merged (28)</strong></summary>
 
 | Repository | Pull request | Updated (UTC) |
 | :--- | :--- | :--- |
+| <sub>microsoft</sub><br>[sarif-vscode-extension](https://github.com/microsoft/sarif-vscode-extension) | [#715 · Honor requested SARIF diagnostic code action kinds](https://github.com/microsoft/sarif-vscode-extension/pull/715) | 2027-01-01 |
 | <sub>microsoft</sub><br>[FLAML](https://github.com/microsoft/FLAML) | [#1819 · fix&#40;automl&#41;&#58; respect metric constraints when retraining from a log](https://github.com/microsoft/FLAML/pull/1819) | 2026-12-31 |
 | <sub>microsoft</sub><br>[FLAML](https://github.com/microsoft/FLAML) | [#1740 · fix&#40;time&#95;series&#41;&#58; preserve daily forecast wall time across DST](https://github.com/microsoft/FLAML/pull/1740) | 2026-12-29 |
 | <sub>google</sub><br>[recaptcha](https://github.com/google/recaptcha) | [#680 · fix&#58; exclude test classes from standalone autoloading](https://github.com/google/recaptcha/pull/680) | 2026-12-28 |
